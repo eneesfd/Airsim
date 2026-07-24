@@ -5,6 +5,7 @@
 #include "CoreMinimal.h"
 #include "Components/SceneComponent.h"
 #include "ObjectFilter.h"
+#include <string>
 #include "DetectionComponent.generated.h"
 
 USTRUCT()
@@ -13,16 +14,16 @@ struct FDetectionInfo
     GENERATED_BODY()
 
     UPROPERTY()
-    AActor* Actor;
+    AActor* Actor = nullptr;
 
     UPROPERTY()
-    FBox2D Box2D;
+    FBox2D Box2D = FBox2D(ForceInit);
 
     UPROPERTY()
-    FBox Box3D;
+    FBox Box3D = FBox(ForceInit);
 
     UPROPERTY()
-    FTransform RelativeTransform;
+    FTransform RelativeTransform = FTransform::Identity;
 };
 
 UCLASS(ClassGroup = (Custom), meta = (BlueprintSpawnableComponent))

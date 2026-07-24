@@ -40,7 +40,7 @@ ASimModeBase::ASimModeBase()
 
     static ConstructorHelpers::FClassFinder<APIPCamera> external_camera_class(TEXT("Blueprint'/AirSim/Blueprints/BP_PIPCamera'"));
     external_camera_class_ = external_camera_class.Succeeded() ? external_camera_class.Class : nullptr;
-    static ConstructorHelpers::FClassFinder<ACameraDirector> camera_director_class(TEXT("Blueprint'/AirSim/Blueprints/BP_CameraDirector'"));
+    static ConstructorHelpers::FClassFinder<AAirSimCameraDirector> camera_director_class(TEXT("Blueprint'/AirSim/Blueprints/BP_CameraDirector'"));
     camera_director_class_ = camera_director_class.Succeeded() ? camera_director_class.Class : nullptr;
 
     static ConstructorHelpers::FObjectFinder<UParticleSystem> collision_display(TEXT("ParticleSystem'/AirSim/StarterContent/Particles/P_Explosion.P_Explosion'"));
@@ -110,11 +110,18 @@ void ASimModeBase::BeginPlay()
     }
     player_start_transform = fpv_pawn->GetActorTransform();
     player_loc = player_start_transform.GetLocation();
-    // Move the world origin to the player's location (this moves the coordinate system and adds
-    // a corresponding offset to all positions to compensate for the shift)
-    this->GetWorld()->SetNewWorldOrigin(FIntVector(player_loc) + this->GetWorld()->OriginLocation);
-    // Regrab the player's position after the offset has been added (which should be 0,0,0 now)
-    player_start_transform = fpv_pawn->GetActorTransform();
+    // Rebasing a World Partition world while PIE is starting can mutate Landscape's
+    // component containers during iteration in UE 5.8. Keep the existing world origin
+    // for partitioned worlds and use the pawn transform as the local NED origin instead.
+    UWorld* world = this->GetWorld();
+    if (world != nullptr && !world->IsPartitionedWorld()) {
+        world->SetNewWorldOrigin(FIntVector(player_loc) + world->OriginLocation);
+        // Regrab the player's position after the offset has been added (which should be 0,0,0 now).
+        player_start_transform = fpv_pawn->GetActorTransform();
+    }
+    else {
+        UE_LOG(LogTemp, Display, TEXT("AirSim: Skipping world-origin rebasing for a World Partition map."));
+    }
     global_ned_transform_.reset(new NedTransform(player_start_transform,
                                                  UAirBlueprintLib::GetWorldToMetersScale(this)));
 
@@ -226,7 +233,7 @@ void ASimModeBase::initializeTimeOfDay()
         static const FName sun_prop_name(TEXT("Directional light actor"));
         auto* p = sky_sphere_class_->FindPropertyByName(sun_prop_name);
 
-#if ENGINE_MINOR_VERSION > 24
+#if ENGINE_MAJOR_VERSION > 4 || ENGINE_MINOR_VERSION > 24
         FObjectProperty* sun_prop = CastFieldChecked<FObjectProperty>(p);
 #else
         UObjectProperty* sun_prop = Cast<UObjectProperty>(p);
@@ -439,13 +446,13 @@ const msr::airlib::AirSimSettings& ASimModeBase::getSettings() const
 void ASimModeBase::initializeCameraDirector(const FTransform& camera_transform, float follow_distance)
 {
     TArray<AActor*> camera_dirs;
-    UAirBlueprintLib::FindAllActor<ACameraDirector>(this, camera_dirs);
+    UAirBlueprintLib::FindAllActor<AAirSimCameraDirector>(this, camera_dirs);
     if (camera_dirs.Num() == 0) {
         //create director
         FActorSpawnParameters camera_spawn_params;
         camera_spawn_params.SpawnCollisionHandlingOverride = ESpawnActorCollisionHandlingMethod::AdjustIfPossibleButAlwaysSpawn;
         camera_spawn_params.Name = "CameraDirector";
-        CameraDirector = this->GetWorld()->SpawnActor<ACameraDirector>(camera_director_class_,
+        CameraDirector = this->GetWorld()->SpawnActor<AAirSimCameraDirector>(camera_director_class_,
                                                                        camera_transform,
                                                                        camera_spawn_params);
         CameraDirector->setFollowDistance(follow_distance);
@@ -457,7 +464,7 @@ void ASimModeBase::initializeCameraDirector(const FTransform& camera_transform, 
                                                                                   camera_spawn_params);
     }
     else {
-        CameraDirector = static_cast<ACameraDirector*>(camera_dirs[0]);
+        CameraDirector = static_cast<AAirSimCameraDirector*>(camera_dirs[0]);
     }
 }
 
