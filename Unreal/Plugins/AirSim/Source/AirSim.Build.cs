@@ -74,7 +74,11 @@ public class AirSim : ModuleRules
     public AirSim(ReadOnlyTargetRules Target) : base(Target)
     {
         //bEnforceIWYU = true; //to support 4.16
+        // Use a module-local PCH so the legacy Eigen compatibility definition
+        // below is active before libc++ is loaded, while retaining the broad
+        // Engine declarations expected by the original AirSim sources.
         PCHUsage = PCHUsageMode.UseExplicitOrSharedPCHs;
+        PrivatePCHHeaderFile = "AirSimPCH.h";
 
         bEnableExceptions = true;
 
@@ -85,6 +89,9 @@ public class AirSim : ModuleRules
         PublicDefinitions.Add("_SCL_SECURE_NO_WARNINGS=1");
         PublicDefinitions.Add("_CRT_SECURE_NO_WARNINGS=1");
         PublicDefinitions.Add("HMD_MODULE_INCLUDED=0");
+        // Eigen 3.3.7 still uses std::result_of, which libc++ hides in C++20.
+        // UE 5.5 supports restoring this removed trait for legacy dependencies.
+        PublicDefinitions.Add("_LIBCPP_ENABLE_CXX20_REMOVED_TYPE_TRAITS=1");
 
         PublicIncludePaths.Add(Path.Combine(AirLibPath, "include"));
         PublicIncludePaths.Add(Path.Combine(AirLibPath, "deps", "eigen3"));
@@ -105,12 +112,8 @@ public class AirSim : ModuleRules
             PublicAdditionalLibraries.Add("dxguid.lib");
         }
 
-		if (Target.Platform == UnrealTargetPlatform.Linux)
-		{
-			// needed when packaging
-			PublicAdditionalLibraries.Add("stdc++");
-			PublicAdditionalLibraries.Add("supc++");
-		}
+		// UE 5.5 Linux uses its bundled libc++ runtime. Linking the host
+		// libstdc++/libsupc++ here would mix C++ standard-library ABIs.
     }
 
     static void CopyFileIfNewer(string srcFilePath, string destFolder)

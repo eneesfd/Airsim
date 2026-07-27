@@ -53,7 +53,14 @@ if $debug; then
     build_dir=build_debug
 else
     build_dir=build_release
-fi 
+fi
+
+# Keep Unreal-toolchain objects separate from host-toolchain objects. Mixing
+# Ubuntu 24.04 glibc symbols into a UE plugin breaks against Unreal's portable
+# Rocky Linux sysroot at link time.
+if [[ -n "${UE_ROOT:-}" ]]; then
+    build_dir="${build_dir}_ue55"
+fi
 if [ "$(uname)" == "Darwin" ]; then
     # llvm v8 is too old for Big Sur see
     # https://github.com/microsoft/AirSim/issues/3691
@@ -64,11 +71,28 @@ if [ "$(uname)" == "Darwin" ]; then
     export CXX="$(brew --prefix)/opt/llvm/bin/clang++"
 else
     if $gcc; then
-        export CC="gcc-8"
-        export CXX="g++-8"
+        export CC="${CC:-gcc}"
+        export CXX="${CXX:-g++}"
+    elif [[ -n "${UE_ROOT:-}" ]]; then
+        UE_SDK_ROOT="${UE_ROOT}/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v23_clang-18.1.0-rockylinux8/x86_64-unknown-linux-gnu"
+        UE_LIBCXX_ROOT="${UE_ROOT}/Engine/Source/ThirdParty/Unix/LibCxx"
+
+        if [[ ! -x "${UE_SDK_ROOT}/bin/clang++" || ! -d "${UE_LIBCXX_ROOT}/include/c++/v1" ]]; then
+            echo "ERROR: UE_ROOT does not point to a complete Unreal Engine 5.5 Linux installation."
+            exit 1
+        fi
+
+        export CC="${UE_SDK_ROOT}/bin/clang"
+        export CXX="${UE_SDK_ROOT}/bin/clang++"
+        export CFLAGS="${CFLAGS:-} --sysroot=${UE_SDK_ROOT}"
+        export CXXFLAGS="${CXXFLAGS:-} --sysroot=${UE_SDK_ROOT} -nostdinc++ -isystem${UE_LIBCXX_ROOT}/include -isystem${UE_LIBCXX_ROOT}/include/c++/v1"
+        export LDFLAGS="${LDFLAGS:-} --sysroot=${UE_SDK_ROOT} -L${UE_LIBCXX_ROOT}/lib/Unix/x86_64-unknown-linux-gnu"
     else
-        export CC="clang-8"
-        export CXX="clang++-8"
+        # UE 5.5's Linux toolchain is based on Clang/libc++ 18. Keep the
+        # compiler overridable, but use the matching Ubuntu compiler by
+        # default so the AirSim static libraries have a compatible ABI.
+        export CC="${CC:-clang-18}"
+        export CXX="${CXX:-clang++-18}"
     fi
 fi
 
@@ -116,8 +140,10 @@ popd >/dev/null
 pushd $build_dir  >/dev/null
 # final linking of the binaries can fail due to a missing libc++abi library
 # (happens on Fedora, see https://bugzilla.redhat.com/show_bug.cgi?id=1332306).
-# So we only build the libraries here for now
-make -j"$(nproc)"
+# So we only build the libraries here for now. Building the sample executables
+# is unnecessary for the Unreal plugin and would require additional host
+# runtime libraries when using Unreal's portable sysroot.
+make -j"$(nproc)" AirLib MavLinkCom rpc
 popd >/dev/null
 
 mkdir -p AirLib/lib/x64/$folder_name
