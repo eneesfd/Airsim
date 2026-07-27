@@ -1,0 +1,25 @@
+{
+  "FileVersion": 3,
+  "Version": 1,
+  "VersionName": "0.1.0",
+  "FriendlyName": "Fixed Wing Simulation",
+  "Description": "Physics-free fixed-wing visualization and MAVLink telemetry bridge for UE 5.5.",
+  "Category": "Simulation",
+  "CreatedBy": "AirSim project contributors",
+  "CanContainContent": false,
+  "EnabledByDefault": false,
+  "IsBetaVersion": true,
+  "Modules": [
+    {
+      "Name": "FixedWingSim",
+      "Type": "Runtime",
+      "LoadingPhase": "Default"
+    }
+  ],
+  "Plugins": [
+    {
+      "Name": "AirSim",
+      "Enabled": true
+    }
+  ]
+}

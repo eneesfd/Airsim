@@ -1,0 +1,101 @@
+schema_version: 1
+name: fixedwing_baseline
+description: Zero-wind runway takeoff, transit, 60-second observation loiter, and explicit landing sequence.
+aircraft:
+  jsbsim_model: Rascal
+  parameter_overlay: config/fixedwing/plane-jsbsim.parm
+home:
+  latitude_deg: -35.363261
+  longitude_deg: 149.165230
+  altitude_msl_m: 583.0
+runway:
+  heading_deg: 0.0
+  required_length_m: 1200.0
+  touchdown_forward_m: 150.0
+altitude_reference: relative_home
+flight_envelope_seed:
+  stall_speed_mps: 9.0
+  rotation_speed_mps: 11.5
+  approach_speed_mps: 12.0
+  cruise_speed_mps: 20.0
+  maximum_bank_deg: 30.0
+  loiter_radius_m: 100.0
+mission:
+  - name: takeoff
+    command: TAKEOFF
+    forward_m: 500.0
+    right_m: 0.0
+    altitude_m: 60.0
+    pitch_deg: 10.0
+  - name: climb_out
+    command: WAYPOINT
+    forward_m: 900.0
+    right_m: 0.0
+    altitude_m: 80.0
+  - name: transit_start
+    command: WAYPOINT
+    forward_m: 1300.0
+    right_m: 300.0
+    altitude_m: 100.0
+  - name: observation_entry
+    command: WAYPOINT
+    forward_m: 1600.0
+    right_m: 800.0
+    altitude_m: 100.0
+  - name: observation
+    command: LOITER_TIME
+    forward_m: 1800.0
+    right_m: 800.0
+    altitude_m: 100.0
+    duration_s: 60.0
+    radius_m: 100.0
+  - name: observation_exit
+    command: WAYPOINT
+    forward_m: 1800.0
+    right_m: 400.0
+    altitude_m: 100.0
+  - name: return
+    command: WAYPOINT
+    forward_m: 800.0
+    right_m: -300.0
+    altitude_m: 80.0
+  - name: landing_sequence
+    command: DO_LAND_START
+    forward_m: 700.0
+    right_m: 300.0
+    altitude_m: 60.0
+  - name: downwind
+    command: WAYPOINT
+    forward_m: 700.0
+    right_m: 300.0
+    altitude_m: 60.0
+  - name: base
+    command: WAYPOINT
+    forward_m: -700.0
+    right_m: 300.0
+    altitude_m: 60.0
+  - name: final_intercept
+    command: WAYPOINT
+    forward_m: -1100.0
+    right_m: 0.0
+    altitude_m: 60.0
+  - name: land
+    command: LAND
+    forward_m: 150.0
+    right_m: 0.0
+    altitude_m: 0.0
+acceptance:
+  observation_minimum_s: 60.0
+  maximum_bank_deg: 40.0
+  minimum_normal_flight_airspeed_mps: 10.0
+  maximum_airspeed_mps: 30.0
+  touchdown_cross_track_m: 30.0
+  touchdown_vertical_speed_minimum_mps: -0.5
+  touchdown_vertical_speed_mps: 3.0
+  touchdown_telemetry_max_delta_s: 0.5
+  final_cross_track_m: 30.0
+  final_groundspeed_mps: 0.5
+  final_groundspeed_hold_s: 5.0
+  telemetry_stale_timeout_s: 3.0
+  telemetry_final_max_age_s: 2.0
+  mission_timeout_s: 720.0

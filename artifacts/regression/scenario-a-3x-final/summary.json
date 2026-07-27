@@ -1,0 +1,230 @@
+{
+  "status": "PASS",
+  "scope": "scenario-a-three-run-regression",
+  "run_count": 3,
+  "minimum_required_runs": 3,
+  "runs": [
+    {
+      "run_id": "20260727T085715Z",
+      "path": "/home/enes/Projects/AirSim/artifacts/runs/20260727T085715Z",
+      "hashes": {
+        "mission.waypoints": "3ebd5765f63ef419642c90099a393672902b7a068abfa30a5c6fc94b151406f3",
+        "parameters-overlay.parm": "db5cface3be8c0e8dd002b4b0d70ada81427fe81e39d5ed897cca694c711094f"
+      },
+      "runtime": {
+        "run_id": "20260727T085715Z",
+        "aircraft_model": "Rascal",
+        "commits": {
+          "airsim": "583fcbcad2cfd658aa3473c0c065c629375f1d9d",
+          "ardupilot": "1511f27194f1dcc3728270883047bdf022b3fd53",
+          "jsbsim": "3b25f25e49b42d0489c04ac805674fc1450ca579"
+        },
+        "versions": {
+          "ardupilot": "4.7.0",
+          "ardupilot_revision": "1511f271",
+          "jsbsim": "1.3.1"
+        }
+      },
+      "metrics": {
+        "mission_duration_wall_s": 484.9556897849834,
+        "observation_duration_s": 60.0,
+        "maximum_relative_altitude_m": 100.598,
+        "maximum_airspeed_mps": 24.13794708251953,
+        "minimum_normal_airspeed_mps": 19.28673553466797,
+        "maximum_bank_deg": 34.94924811497109,
+        "touchdown_vertical_speed_down_mps": -0.07,
+        "touchdown_along_runway_m": 140.19293460351236,
+        "touchdown_cross_track_m": 0.09997118340354748,
+        "final_groundspeed_mps": 0.03290681168437004,
+        "final_along_runway_m": 194.73459862023049,
+        "final_cross_track_m": 15.5682398603985
+      }
+    },
+    {
+      "run_id": "20260727T090732Z",
+      "path": "/home/enes/Projects/AirSim/artifacts/runs/20260727T090732Z",
+      "hashes": {
+        "mission.waypoints": "3ebd5765f63ef419642c90099a393672902b7a068abfa30a5c6fc94b151406f3",
+        "parameters-overlay.parm": "db5cface3be8c0e8dd002b4b0d70ada81427fe81e39d5ed897cca694c711094f"
+      },
+      "runtime": {
+        "run_id": "20260727T090732Z",
+        "aircraft_model": "Rascal",
+        "commits": {
+          "airsim": "583fcbcad2cfd658aa3473c0c065c629375f1d9d",
+          "ardupilot": "1511f27194f1dcc3728270883047bdf022b3fd53",
+          "jsbsim": "3b25f25e49b42d0489c04ac805674fc1450ca579"
+        },
+        "versions": {
+          "ardupilot": "4.7.0",
+          "ardupilot_revision": "1511f271",
+          "jsbsim": "1.3.1"
+        }
+      },
+      "metrics": {
+        "mission_duration_wall_s": 484.94204753098893,
+        "observation_duration_s": 60.0,
+        "maximum_relative_altitude_m": 100.613,
+        "maximum_airspeed_mps": 24.124059677124023,
+        "minimum_normal_airspeed_mps": 19.27583885192871,
+        "maximum_bank_deg": 34.926476264278264,
+        "touchdown_vertical_speed_down_mps": 0.37,
+        "touchdown_along_runway_m": 143.45478350956682,
+        "touchdown_cross_track_m": 0.09997118340354748,
+        "final_groundspeed_mps": 0.0341959148645401,
+        "final_along_runway_m": 200.92545470652394,
+        "final_cross_track_m": 14.168643282416644
+      }
+    },
+    {
+      "run_id": "20260727T091729Z",
+      "path": "/home/enes/Projects/AirSim/artifacts/runs/20260727T091729Z",
+      "hashes": {
+        "mission.waypoints": "3ebd5765f63ef419642c90099a393672902b7a068abfa30a5c6fc94b151406f3",
+        "parameters-overlay.parm": "db5cface3be8c0e8dd002b4b0d70ada81427fe81e39d5ed897cca694c711094f"
+      },
+      "runtime": {
+        "run_id": "20260727T091729Z",
+        "aircraft_model": "Rascal",
+        "commits": {
+          "airsim": "583fcbcad2cfd658aa3473c0c065c629375f1d9d",
+          "ardupilot": "1511f27194f1dcc3728270883047bdf022b3fd53",
+          "jsbsim": "3b25f25e49b42d0489c04ac805674fc1450ca579"
+        },
+        "versions": {
+          "ardupilot": "4.7.0",
+          "ardupilot_revision": "1511f271",
+          "jsbsim": "1.3.1"
+        }
+      },
+      "metrics": {
+        "mission_duration_wall_s": 483.9727284129767,
+        "observation_duration_s": 60.0,
+        "maximum_relative_altitude_m": 100.626,
+        "maximum_airspeed_mps": 24.139453887939453,
+        "minimum_normal_airspeed_mps": 19.39386558532715,
+        "maximum_bank_deg": 34.98647947613683,
+        "touchdown_vertical_speed_down_mps": 0.34,
+        "touchdown_along_runway_m": 133.39186868787104,
+        "touchdown_cross_track_m": 0.12723605019558012,
+        "final_groundspeed_mps": 0.01540092658251524,
+        "final_along_runway_m": 191.1399079891488,
+        "final_cross_track_m": 16.595216571558197
+      }
+    }
+  ],
+  "input_consistency": {
+    "mission.waypoints": {
+      "consistent": true,
+      "sha256": "3ebd5765f63ef419642c90099a393672902b7a068abfa30a5c6fc94b151406f3",
+      "observed_sha256": [
+        "3ebd5765f63ef419642c90099a393672902b7a068abfa30a5c6fc94b151406f3"
+      ]
+    },
+    "parameters-overlay.parm": {
+      "consistent": true,
+      "sha256": "db5cface3be8c0e8dd002b4b0d70ada81427fe81e39d5ed897cca694c711094f",
+      "observed_sha256": [
+        "db5cface3be8c0e8dd002b4b0d70ada81427fe81e39d5ed897cca694c711094f"
+      ]
+    }
+  },
+  "commits": {
+    "airsim": [
+      "583fcbcad2cfd658aa3473c0c065c629375f1d9d"
+    ],
+    "ardupilot": [
+      "1511f27194f1dcc3728270883047bdf022b3fd53"
+    ],
+    "jsbsim": [
+      "3b25f25e49b42d0489c04ac805674fc1450ca579"
+    ]
+  },
+  "metrics": {
+    "mission_duration_wall_s": {
+      "minimum": 483.9727284129767,
+      "maximum": 484.9556897849834,
+      "mean": 484.62348857631633,
+      "population_stddev": 0.4601906274692984,
+      "range": 0.9829613720066845
+    },
+    "observation_duration_s": {
+      "minimum": 60.0,
+      "maximum": 60.0,
+      "mean": 60.0,
+      "population_stddev": 0.0,
+      "range": 0.0
+    },
+    "maximum_relative_altitude_m": {
+      "minimum": 100.598,
+      "maximum": 100.626,
+      "mean": 100.61233333333332,
+      "population_stddev": 0.011440668201155996,
+      "range": 0.028000000000005798
+    },
+    "maximum_airspeed_mps": {
+      "minimum": 24.124059677124023,
+      "maximum": 24.139453887939453,
+      "mean": 24.133820215861004,
+      "population_stddev": 0.006929103018930596,
+      "range": 0.015394210815429688
+    },
+    "minimum_normal_airspeed_mps": {
+      "minimum": 19.27583885192871,
+      "maximum": 19.39386558532715,
+      "mean": 19.31881332397461,
+      "population_stddev": 0.05325608493732512,
+      "range": 0.1180267333984375
+    },
+    "maximum_bank_deg": {
+      "minimum": 34.926476264278264,
+      "maximum": 34.98647947613683,
+      "mean": 34.954067951795395,
+      "population_stddev": 0.024732158264031173,
+      "range": 0.0600032118585645
+    },
+    "touchdown_vertical_speed_down_mps": {
+      "minimum": -0.07,
+      "maximum": 0.37,
+      "mean": 0.21333333333333335,
+      "population_stddev": 0.2007209228976613,
+      "range": 0.44
+    },
+    "touchdown_along_runway_m": {
+      "minimum": 133.39186868787104,
+      "maximum": 143.45478350956682,
+      "mean": 139.01319560031675,
+      "population_stddev": 4.192008409972632,
+      "range": 10.062914821695784
+    },
+    "touchdown_cross_track_m": {
+      "minimum": 0.09997118340354748,
+      "maximum": 0.12723605019558012,
+      "mean": 0.10905947233422503,
+      "population_stddev": 0.012852781464529462,
+      "range": 0.027264866792032647
+    },
+    "final_groundspeed_mps": {
+      "minimum": 0.01540092658251524,
+      "maximum": 0.0341959148645401,
+      "mean": 0.027501217710475128,
+      "population_stddev": 0.008572367653817302,
+      "range": 0.01879498828202486
+    },
+    "final_along_runway_m": {
+      "minimum": 191.1399079891488,
+      "maximum": 200.92545470652394,
+      "mean": 195.5999871053011,
+      "population_stddev": 4.041526449420842,
+      "range": 9.785546717375126
+    },
+    "final_cross_track_m": {
+      "minimum": 14.168643282416644,
+      "maximum": 16.595216571558197,
+      "mean": 15.444033238124447,
+      "population_stddev": 0.99453002155335,
+      "range": 2.426573289141553
+    }
+  },
+  "failure_reasons": []
+}

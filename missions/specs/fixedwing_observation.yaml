@@ -1,0 +1,17 @@
+schema_version: 1
+name: fixedwing_observation
+description: Operational seed derived from the baseline; wind and gimbal remain disabled until baseline acceptance passes.
+extends: fixedwing_baseline
+scenario:
+  wind_north_mps: 0.0
+  wind_east_mps: 0.0
+  turbulence: 0.0
+camera:
+  mode: fixed
+  pitch_deg: -45.0
+  yaw_deg: 0.0
+  horizontal_fov_deg: 90.0
+  width: 1280
+  height: 720
+  frame_rate: 30
+  observation_recording: true

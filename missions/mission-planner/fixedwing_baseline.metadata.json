@@ -1,0 +1,290 @@
+{
+  "name": "fixedwing_baseline",
+  "home": {
+    "latitude_deg": -35.363261,
+    "longitude_deg": 149.16523,
+    "altitude_msl_m": 583.0
+  },
+  "runway": {
+    "heading_deg": 0.0,
+    "required_length_m": 1200.0,
+    "touchdown_forward_m": 150.0
+  },
+  "aircraft": {
+    "jsbsim_model": "Rascal",
+    "parameter_overlay": "config/fixedwing/plane-jsbsim.parm"
+  },
+  "flight_envelope_seed": {
+    "stall_speed_mps": 9.0,
+    "rotation_speed_mps": 11.5,
+    "approach_speed_mps": 12.0,
+    "cruise_speed_mps": 20.0,
+    "maximum_bank_deg": 30.0,
+    "loiter_radius_m": 100.0
+  },
+  "acceptance": {
+    "observation_minimum_s": 60.0,
+    "maximum_bank_deg": 40.0,
+    "minimum_normal_flight_airspeed_mps": 10.0,
+    "maximum_airspeed_mps": 30.0,
+    "touchdown_cross_track_m": 30.0,
+    "touchdown_vertical_speed_minimum_mps": -0.5,
+    "touchdown_vertical_speed_mps": 3.0,
+    "touchdown_telemetry_max_delta_s": 0.5,
+    "final_cross_track_m": 30.0,
+    "final_groundspeed_mps": 0.5,
+    "final_groundspeed_hold_s": 5.0,
+    "telemetry_stale_timeout_s": 3.0,
+    "telemetry_final_max_age_s": 2.0,
+    "mission_timeout_s": 720.0
+  },
+  "items": [
+    {
+      "sequence": 0,
+      "current": 1,
+      "frame": 0,
+      "command": 16,
+      "params": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "latitude_deg": -35.363261,
+      "longitude_deg": 149.16523,
+      "altitude_m": 583.0,
+      "autocontinue": 1,
+      "name": "HOME",
+      "north_m": 0.0,
+      "east_m": 0.0
+    },
+    {
+      "sequence": 1,
+      "current": 0,
+      "frame": 3,
+      "command": 22,
+      "params": [
+        10.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "latitude_deg": -35.35875435348613,
+      "longitude_deg": 149.16523,
+      "altitude_m": 60.0,
+      "autocontinue": 1,
+      "name": "takeoff",
+      "north_m": 500.0,
+      "east_m": 0.0
+    },
+    {
+      "sequence": 2,
+      "current": 0,
+      "frame": 3,
+      "command": 16,
+      "params": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "latitude_deg": -35.35514903627503,
+      "longitude_deg": 149.16523,
+      "altitude_m": 80.0,
+      "autocontinue": 1,
+      "name": "climb_out",
+      "north_m": 900.0,
+      "east_m": 0.0
+    },
+    {
+      "sequence": 3,
+      "current": 0,
+      "frame": 3,
+      "command": 16,
+      "params": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "latitude_deg": -35.351543719063926,
+      "longitude_deg": 149.1685309511964,
+      "altitude_m": 100.0,
+      "autocontinue": 1,
+      "name": "transit_start",
+      "north_m": 1300.0,
+      "east_m": 300.0
+    },
+    {
+      "sequence": 4,
+      "current": 0,
+      "frame": 3,
+      "command": 16,
+      "params": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "latitude_deg": -35.3488397311556,
+      "longitude_deg": 149.17403253652375,
+      "altitude_m": 100.0,
+      "autocontinue": 1,
+      "name": "observation_entry",
+      "north_m": 1600.0,
+      "east_m": 800.0
+    },
+    {
+      "sequence": 5,
+      "current": 0,
+      "frame": 3,
+      "command": 19,
+      "params": [
+        60.0,
+        0.0,
+        100.0,
+        0.0
+      ],
+      "latitude_deg": -35.34703707255005,
+      "longitude_deg": 149.17403253652375,
+      "altitude_m": 100.0,
+      "autocontinue": 1,
+      "name": "observation",
+      "north_m": 1800.0,
+      "east_m": 800.0
+    },
+    {
+      "sequence": 6,
+      "current": 0,
+      "frame": 3,
+      "command": 16,
+      "params": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "latitude_deg": -35.34703707255005,
+      "longitude_deg": 149.16963126826187,
+      "altitude_m": 100.0,
+      "autocontinue": 1,
+      "name": "observation_exit",
+      "north_m": 1800.0,
+      "east_m": 400.0
+    },
+    {
+      "sequence": 7,
+      "current": 0,
+      "frame": 3,
+      "command": 16,
+      "params": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "latitude_deg": -35.3560503655778,
+      "longitude_deg": 149.16192904880361,
+      "altitude_m": 80.0,
+      "autocontinue": 1,
+      "name": "return",
+      "north_m": 800.0,
+      "east_m": -300.0
+    },
+    {
+      "sequence": 8,
+      "current": 0,
+      "frame": 3,
+      "command": 189,
+      "params": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "latitude_deg": -35.35695169488058,
+      "longitude_deg": 149.1685309511964,
+      "altitude_m": 60.0,
+      "autocontinue": 1,
+      "name": "landing_sequence",
+      "north_m": 700.0,
+      "east_m": 300.0
+    },
+    {
+      "sequence": 9,
+      "current": 0,
+      "frame": 3,
+      "command": 16,
+      "params": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "latitude_deg": -35.35695169488058,
+      "longitude_deg": 149.1685309511964,
+      "altitude_m": 60.0,
+      "autocontinue": 1,
+      "name": "downwind",
+      "north_m": 700.0,
+      "east_m": 300.0
+    },
+    {
+      "sequence": 10,
+      "current": 0,
+      "frame": 3,
+      "command": 16,
+      "params": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "latitude_deg": -35.369570305119424,
+      "longitude_deg": 149.1685309511964,
+      "altitude_m": 60.0,
+      "autocontinue": 1,
+      "name": "base",
+      "north_m": -700.0,
+      "east_m": 300.0
+    },
+    {
+      "sequence": 11,
+      "current": 0,
+      "frame": 3,
+      "command": 16,
+      "params": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "latitude_deg": -35.37317562233053,
+      "longitude_deg": 149.16523,
+      "altitude_m": 60.0,
+      "autocontinue": 1,
+      "name": "final_intercept",
+      "north_m": -1100.0,
+      "east_m": 0.0
+    },
+    {
+      "sequence": 12,
+      "current": 0,
+      "frame": 3,
+      "command": 21,
+      "params": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "latitude_deg": -35.36190900604584,
+      "longitude_deg": 149.16523,
+      "altitude_m": 0.0,
+      "autocontinue": 1,
+      "name": "land",
+      "north_m": 150.0,
+      "east_m": 0.0
+    }
+  ]
+}

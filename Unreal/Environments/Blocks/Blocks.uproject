@@ -3,6 +3,9 @@
 	"EngineAssociation": "5.5",
 	"Category": "",
 	"Description": "",
+	"AdditionalPluginDirectories": [
+		"../../ExternalPlugins"
+	],
 	"Modules": [
 		{
 			"Name": "Blocks",
@@ -16,6 +19,10 @@
 	"Plugins": [
 		{
 			"Name": "AirSim",
+			"Enabled": true
+		},
+		{
+			"Name": "FixedWingSim",
 			"Enabled": true
 		},
 		{

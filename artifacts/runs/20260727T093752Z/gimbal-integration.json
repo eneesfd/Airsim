@@ -1,0 +1,139 @@
+{
+  "status": "PASS",
+  "connection": "udpin:127.0.0.1:14552",
+  "target_system": 1,
+  "target_component": 0,
+  "aircraft_armed": false,
+  "parameter_validation": "PASS",
+  "parameters": {
+    "CAM1_TYPE": 0.0,
+    "MNT1_DEFLT_MODE": 1.0,
+    "MNT1_LEAD_PTCH": 0.0,
+    "MNT1_LEAD_RLL": 0.0,
+    "MNT1_NEUTRAL_X": 0.0,
+    "MNT1_NEUTRAL_Y": -30.0,
+    "MNT1_NEUTRAL_Z": 0.0,
+    "MNT1_OPTIONS": 0.0,
+    "MNT1_PITCH_MAX": 30.0,
+    "MNT1_PITCH_MIN": -90.0,
+    "MNT1_RETRACT_X": 0.0,
+    "MNT1_RETRACT_Y": 0.0,
+    "MNT1_RETRACT_Z": 0.0,
+    "MNT1_ROLL_MAX": 30.0,
+    "MNT1_ROLL_MIN": -30.0,
+    "MNT1_TYPE": 1.0,
+    "MNT1_YAW_MAX": 90.0,
+    "MNT1_YAW_MIN": -90.0,
+    "SERVO10_FUNCTION": 7.0,
+    "SERVO10_MAX": 1900.0,
+    "SERVO10_MIN": 1100.0,
+    "SERVO10_REVERSED": 0.0,
+    "SERVO10_TRIM": 1500.0,
+    "SERVO11_FUNCTION": 8.0,
+    "SERVO11_MAX": 1900.0,
+    "SERVO11_MIN": 1100.0,
+    "SERVO11_REVERSED": 0.0,
+    "SERVO11_TRIM": 1500.0,
+    "SERVO9_FUNCTION": 6.0,
+    "SERVO9_MAX": 1900.0,
+    "SERVO9_MIN": 1100.0,
+    "SERVO9_REVERSED": 0.0,
+    "SERVO9_TRIM": 1500.0
+  },
+  "baseline_servo_pwm": {
+    "9": 1500,
+    "10": 1500,
+    "11": 1500
+  },
+  "steps": [
+    {
+      "name": "DO_MOUNT_CONTROL",
+      "ack": {
+        "command": 205,
+        "result": 0,
+        "result_name": "MAV_RESULT_ACCEPTED"
+      },
+      "target_angles_deg": {
+        "roll_deg": 10.0,
+        "pitch_deg": -20.0,
+        "yaw_deg": 25.0
+      },
+      "vehicle_attitude_before_command": {
+        "time_boot_ms": 11566,
+        "roll_rad": 0.005223872140049934,
+        "pitch_rad": 0.24685479700565338,
+        "yaw_rad": -0.03163916990160942,
+        "roll_deg": 0.2993058263408345,
+        "pitch_deg": 14.14373802098261,
+        "yaw_deg": -1.8127909026595639
+      },
+      "stabilized_body_target_angles_deg": {
+        "roll_deg": 3.751334821938351,
+        "pitch_deg": -32.69208779816585,
+        "yaw_deg": 25.0
+      },
+      "expected_servo_pwm": {
+        "9": 1611,
+        "10": 1482,
+        "11": 1550
+      },
+      "observed_servo_pwm": {
+        "9": 1610,
+        "10": 1482,
+        "11": 1549
+      },
+      "changed_channels": [
+        9,
+        11
+      ]
+    },
+    {
+      "name": "DO_GIMBAL_MANAGER_PITCHYAW",
+      "ack": {
+        "command": 1000,
+        "result": 0,
+        "result_name": "MAV_RESULT_ACCEPTED"
+      },
+      "target_angles_deg": {
+        "roll_deg": 0.0,
+        "pitch_deg": -60.0,
+        "yaw_deg": -35.0
+      },
+      "vehicle_attitude_before_command": {
+        "time_boot_ms": 11766,
+        "roll_rad": 0.0045237489975988865,
+        "pitch_rad": 0.2469642013311386,
+        "yaw_rad": -0.026563655585050583,
+        "roll_deg": 0.259191725138953,
+        "pitch_deg": 14.15000642709339,
+        "yaw_deg": -1.521985353462516
+      },
+      "stabilized_body_target_angles_deg": {
+        "roll_deg": 7.90379282928626,
+        "pitch_deg": -71.7396729574928,
+        "yaw_deg": -35.0
+      },
+      "expected_servo_pwm": {
+        "9": 1344,
+        "10": 1222,
+        "11": 1605
+      },
+      "observed_servo_pwm": {
+        "9": 1344,
+        "10": 1222,
+        "11": 1605
+      },
+      "changed_channels": [
+        9,
+        10,
+        11
+      ]
+    }
+  ],
+  "camera_trigger": {
+    "configured_type": 0.0,
+    "supported": false,
+    "commands_sent": false,
+    "note": "CAM1_TYPE=0 creates no AP_Camera backend. IMAGE_START_CAPTURE fails; DO_SET_CAM_TRIGG_DIST and broadcast IMAGE_STOP_CAPTURE may ACK without producing a camera action. UE live video is a separate transport and does not imply image-trigger support."
+  }
+}

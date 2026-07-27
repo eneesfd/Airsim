@@ -1,0 +1,669 @@
+Mission Planner config already configured: /home/enes/.local/share/Mission Planner/config.xml
+warning CS1701: Assuming assembly reference `SkiaSharp, Version=2.80.0.0, Culture=neutral, PublicKeyToken=0738eb9f132ed756' matches assembly `SkiaSharp, Version=2.88.0.0, Culture=neutral, PublicKeyToken=0738eb9f132ed756'. You may need to supply runtime policy
+Compilation succeeded - 1 warning(s)
+If your error is about Microsoft.DirectX.DirectInput, please install the latest directx redist from here http://www.microsoft.com/en-us/download/details.aspx?id=35
+
+
+Debug under mono    MONO_LOG_LEVEL=debug mono MissionPlanner.exe
+To fix any filename case issues under mono use    export MONO_IOMAP=drive:case
+for pinvoke      MONO_LOG_LEVEL=debug MONO_LOG_MASK=dll mono MissionPlanner.exe
+watch -n 1 ls -l /proc/$(pidof mono)/fd
+watch -n 1 lsof -p $(pidof mono)
+Data Dir /home/enes/.local/share/Mission Planner/
+Log Dir /home/enes/.local/share/Mission Planner/logs
+Running Dir /home/enes/.local/opt/mission-planner/app/
+User Data Dir /home/enes/.local/share/Mission Planner/
+PlacesRecentDocuments Dir
+PlacesDesktop Dir /home/enes/Desktop
+PlacesPersonal Dir /home/enes
+PlacesMyComputer Dir
+Gtk-Message: 13:32:08.484: Failed to load module "canberra-gtk-module"
+INFO MissionPlanner.Program - ******************* Logging Configured *******************
+INFO MissionPlanner.Program - /home/enes/.local/opt/mission-planner/app/x64/libSkiaSharp
+ERROR MissionPlanner.Program - System.Runtime.InteropServices.MarshalDirectiveException: Return marshalling of stringbuilders is not implemented.
+  at (wrapper managed-to-native) MissionPlanner.Utilities.NativeLibrary.dlerror()
+  at MissionPlanner.Program.Start (System.String[] args) [0x003cf] in <b0e70e19ad564dc7bb0b8e33a4ca21c0>:0
+4.0.0.0
+Splash .ctor
+IconFile
+Splash.Show()
+Debugger.IsAttached False
+Application.DoEvents
+Application.DoEvents
+Setup GMaps 1
+Setup GMaps 2
+Setup GoogleMapProvider API
+Setup Tracking.productName
+Setup Tracking.primaryScreenBitsPerPixel
+Setup Settings.Instance.UserAgent
+Setup check gdal dir
+Setup gdal
+INFO GDAL.GDAL - GDAL static ctor
+ERROR GDAL.GDAL - System.EntryPointNotFoundException: SetDllDirectory assembly:<unknown assembly> type:<unknown type> member:(null)
+  at (wrapper managed-to-native) GDAL.GDAL.SetDllDirectory(string)
+  at GDAL.GDAL..cctor () [0x00090] in <56f62328a3444c2c8fe767f126f1f736>:0
+ERROR GDAL.GDAL - System.TypeInitializationException: The type initializer for 'OSGeo.GDAL.GdalPINVOKE' threw an exception. ---> System.TypeInitializationException: The type initializer for 'SWIGExceptionHelper' threw an exception. ---> System.DllNotFoundException: gdal_wrap assembly:<unknown assembly> type:<unknown type> member:(null)
+  at (wrapper managed-to-native) OSGeo.GDAL.GdalPINVOKE+SWIGExceptionHelper.SWIGRegisterExceptionCallbacks_Gdal(OSGeo.GDAL.GdalPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.GDAL.GdalPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.GDAL.GdalPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.GDAL.GdalPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.GDAL.GdalPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.GDAL.GdalPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.GDAL.GdalPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.GDAL.GdalPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.GDAL.GdalPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.GDAL.GdalPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.GDAL.GdalPINVOKE/SWIGExceptionHelper/ExceptionDelegate)
+  at OSGeo.GDAL.GdalPINVOKE+SWIGExceptionHelper..cctor () [0x000ef] in <48d1eae6ebd945f993d99bbd0863755c>:0
+   --- End of inner exception stack trace ---
+  at (wrapper managed-to-native) System.Object.__icall_wrapper_mono_generic_class_init(intptr)
+  at OSGeo.GDAL.GdalPINVOKE..cctor () [0x00000] in <48d1eae6ebd945f993d99bbd0863755c>:0
+   --- End of inner exception stack trace ---
+  at OSGeo.GDAL.Gdal.AllRegister () [0x00001] in <48d1eae6ebd945f993d99bbd0863755c>:0
+  at GDAL.GdalConfiguration.ConfigureGdal () [0x0000a] in <56f62328a3444c2c8fe767f126f1f736>:0
+  at GDAL.GDAL..cctor () [0x000aa] in <56f62328a3444c2c8fe767f126f1f736>:0
+ERROR GDAL.GDAL - System.TypeInitializationException: The type initializer for 'OSGeo.OGR.Ogr' threw an exception. ---> System.TypeInitializationException: The type initializer for 'OSGeo.OGR.OgrPINVOKE' threw an exception. ---> System.TypeInitializationException: The type initializer for 'SWIGExceptionHelper' threw an exception. ---> System.DllNotFoundException: ogr_wrap assembly:<unknown assembly> type:<unknown type> member:(null)
+  at (wrapper managed-to-native) OSGeo.OGR.OgrPINVOKE+SWIGExceptionHelper.SWIGRegisterExceptionCallbacks_Ogr(OSGeo.OGR.OgrPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.OGR.OgrPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.OGR.OgrPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.OGR.OgrPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.OGR.OgrPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.OGR.OgrPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.OGR.OgrPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.OGR.OgrPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.OGR.OgrPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.OGR.OgrPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.OGR.OgrPINVOKE/SWIGExceptionHelper/ExceptionDelegate)
+  at OSGeo.OGR.OgrPINVOKE+SWIGExceptionHelper..cctor () [0x000ef] in <1f4e8e1f025945059652f9c259c5a3b4>:0
+   --- End of inner exception stack trace ---
+  at (wrapper managed-to-native) System.Object.__icall_wrapper_mono_generic_class_init(intptr)
+  at OSGeo.OGR.OgrPINVOKE..cctor () [0x00000] in <1f4e8e1f025945059652f9c259c5a3b4>:0
+   --- End of inner exception stack trace ---
+  at OSGeo.OGR.Ogr..cctor () [0x0000a] in <1f4e8e1f025945059652f9c259c5a3b4>:0
+   --- End of inner exception stack trace ---
+  at GDAL.GdalConfiguration.ConfigureOgr () [0x0000a] in <56f62328a3444c2c8fe767f126f1f736>:0
+  at GDAL.GDAL..cctor () [0x000c2] in <56f62328a3444c2c8fe767f126f1f736>:0
+INFO GDAL.GDAL - GDAL static ctor - SpatialReference
+ERROR GDAL.GDAL - System.TypeInitializationException: The type initializer for 'OSGeo.OSR.OsrPINVOKE' threw an exception. ---> System.TypeInitializationException: The type initializer for 'SWIGExceptionHelper' threw an exception. ---> System.DllNotFoundException: osr_wrap assembly:<unknown assembly> type:<unknown type> member:(null)
+  at (wrapper managed-to-native) OSGeo.OSR.OsrPINVOKE+SWIGExceptionHelper.SWIGRegisterExceptionCallbacks_Osr(OSGeo.OSR.OsrPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.OSR.OsrPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.OSR.OsrPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.OSR.OsrPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.OSR.OsrPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.OSR.OsrPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.OSR.OsrPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.OSR.OsrPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.OSR.OsrPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.OSR.OsrPINVOKE/SWIGExceptionHelper/ExceptionDelegate,OSGeo.OSR.OsrPINVOKE/SWIGExceptionHelper/ExceptionDelegate)
+  at OSGeo.OSR.OsrPINVOKE+SWIGExceptionHelper..cctor () [0x000ef] in <39e26f9222b3432085b408e97bb51b0d>:0
+   --- End of inner exception stack trace ---
+  at (wrapper managed-to-native) System.Object.__icall_wrapper_mono_generic_class_init(intptr)
+  at OSGeo.OSR.OsrPINVOKE..cctor () [0x00000] in <39e26f9222b3432085b408e97bb51b0d>:0
+   --- End of inner exception stack trace ---
+  at OSGeo.OSR.SpatialReference..ctor (System.String wkt) [0x00000] in <39e26f9222b3432085b408e97bb51b0d>:0
+  at GDAL.GDAL..cctor () [0x000ee] in <56f62328a3444c2c8fe767f126f1f736>:0
+Setup proxy
+Setup proxy
+Setup CleanupFiles
+INFO MissionPlanner.Program - 64bit os True, 64bit process True, OS Arch X64, OS Desc Unix 7.0.0.28, FW Desc Mono 6.8.0.105 (Debian 6.8.0.105+dfsg-3.6ubuntu2 Sun Mar 31 02:55:28 UTC 2024)
+INFO MissionPlanner.Program - Runtime Version v4.0.30319
+INFO MissionPlanner.Program - 6.8.0.105 (Debian 6.8.0.105+dfsg-3.6ubuntu2 Sun Mar 31 02:55:28 UTC 2024)
+Application.Run(new MainV2())
+INFO MissionPlanner.MainV2 - Mainv2 ctor
+INFO MissionPlanner.MainV2 - Loading config
+INFO MissionPlanner.MAVLinkInterface - Subscribed .ctor at offset 0 in file:line:column <filename unknown>:0:0 adsb_UpdatePlanePosition MainV2 System.EventHandler`1[MissionPlanner.Utilities.adsb+PointLatLngAltHdg]
+INFO MissionPlanner.MAVLinkInterface - Subscribed .ctor at offset 0 in file:line:column <filename unknown>:0:0 <.ctor>b__106_0 MainV2 System.EventHandler`1[System.ValueTuple`2[System.String,MAVLink+MAV_COLLISION_THREAT_LEVEL]]
+INFO MissionPlanner.MainV2 - myview width 292 height 273
+INFO MissionPlanner.MainV2 - this   width 1109 height 687
+Background to Color [A=255, R=38, G=39, B=40]
+Control Background to Color [A=255, R=67, G=68, B=69]
+Text to Color [White]
+TextBox Background to Color [A=255, R=67, G=68, B=69]
+Button Text to Color [A=255, R=64, G=87, B=4]
+Button Background top to Color [A=255, R=148, G=193, B=31]
+Button Background bottom to Color [A=255, R=205, G=226, B=150]
+ProgressBar Top to Color [A=255, R=102, G=139, B=26]
+ProgressBar Bottom to Color [A=255, R=124, G=164, B=40]
+ProgressBar Outline to Color [A=255, R=150, G=174, B=112]
+BannerColor1 to Color [A=255, R=64, G=87, B=4]
+BannerColor2 to Color [A=255, R=148, G=193, B=31]
+Disabled Button to Color [A=150, R=43, G=58, B=3]
+Button Mouseover to Color [A=73, R=43, G=58, B=3]
+Button Mousedown to Color [A=73, R=43, G=58, B=3]
+CurrentPPM Background to Color [Green]
+Graph Chart Fill to Color [A=255, R=31, G=31, B=32]
+Graph Pane Fill to Color [A=255, R=55, G=55, B=56]
+Graph Legend Fill to Color [A=255, R=133, G=132, B=131]
+Rich Text Box text to Color [WhiteSmoke]
+BackStageView Button Area to Color [Black]
+BSV Unselected Text to Color [WhiteSmoke]
+Horizontal ProgressBar to Color [A=255, R=148, G=193, B=31]
+HUD text and drawings to Color [LightGray]
+HUD Ground top to Color [A=255, R=155, G=184, B=36]
+HUD Ground bottom to Color [A=255, R=65, G=79, B=7]
+HUD Sky top to Color [Blue]
+HUD Sky bottom to Color [LightBlue]
+BurntKermit.mpsystheme theme is loading
+Background to Color [A=255, R=38, G=39, B=40]
+Control Background to Color [A=255, R=67, G=68, B=69]
+Text to Color [White]
+TextBox Background to Color [A=255, R=67, G=68, B=69]
+Button Text to Color [A=255, R=64, G=87, B=4]
+Button Background top to Color [A=255, R=148, G=193, B=31]
+Button Background bottom to Color [A=255, R=205, G=226, B=150]
+ProgressBar Top to Color [A=255, R=102, G=139, B=26]
+ProgressBar Bottom to Color [A=255, R=124, G=164, B=40]
+ProgressBar Outline to Color [A=255, R=150, G=174, B=112]
+BannerColor1 to Color [A=255, R=64, G=87, B=4]
+BannerColor2 to Color [A=255, R=148, G=193, B=31]
+Disabled Button to Color [A=150, R=43, G=58, B=3]
+Button Mouseover to Color [A=73, R=43, G=58, B=3]
+Button Mousedown to Color [A=73, R=43, G=58, B=3]
+CurrentPPM Background to Color [Green]
+Graph Chart Fill to Color [A=255, R=31, G=31, B=32]
+Graph Pane Fill to Color [A=255, R=55, G=55, B=56]
+Graph Legend Fill to Color [A=255, R=133, G=132, B=131]
+Rich Text Box text to Color [WhiteSmoke]
+BackStageView Button Area to Color [Black]
+BSV Unselected Text to Color [WhiteSmoke]
+Horizontal ProgressBar to Color [A=255, R=148, G=193, B=31]
+HUD text and drawings to Color [LightGray]
+HUD Ground top to Color [A=255, R=155, G=184, B=36]
+HUD Ground bottom to Color [A=255, R=65, G=79, B=7]
+HUD Sky top to Color [Blue]
+HUD Sky bottom to Color [LightBlue]
+INFO MissionPlanner.Utilities.srtm - .cctor
+INFO MissionPlanner.Utilities.srtm - requestRunner start
+INFO MissionPlanner.Utilities.srtm - /home/enes/.local/share/Mission Planner/srtm
+INFO MissionPlanner.Utilities.Speech - TTS: init, mono = True
+INFO MissionPlanner.MainV2 - Create FD
+INFO MissionPlanner.GCSViews.FlightData - Ctor Start
+INFO MissionPlanner.Controls.HUD - Static HUD ctor
+INFO MissionPlanner.Controls.HUD - OnResize start
+INFO MissionPlanner.Controls.HUD - Instance HUD ctor
+INFO MissionPlanner.Controls.HUD - OnResize start
+INFO MissionPlanner.GCSViews.FlightData - Components Done
+INFO MissionPlanner.GCSViews.FlightData - Tunning Graph Settings
+INFO MissionPlanner.GCSViews.FlightData - HUD Settings
+INFO MissionPlanner.GCSViews.FlightData - Graph Setup
+INFO MissionPlanner.GCSViews.FlightData - Map Setup
+INFO MissionPlanner.MainV2 - Create FP
+INFO MissionPlanner.GCSViews.FlightPlanner - Loading wp params
+INFO MissionPlanner.GCSViews.FlightPlanner - param WP_RADIUS 30
+INFO MissionPlanner.GCSViews.FlightPlanner - param LOITER_RADIUS 45
+INFO MissionPlanner.GCSViews.FlightPlanner - Reading MAV_CMD for ArduPlane
+INFO MissionPlanner.GCSViews.FlightPlanner - Command item count 0 orig list 55
+INFO MissionPlanner.GCSViews.FlightPlanner - Reading MAV_CMD for ArduPlane
+INFO MissionPlanner.GCSViews.FlightPlanner - Command item count 0 orig list 55
+INFO MissionPlanner.GCSViews.FlightPlanner - updateMapType invoke req? False
+INFO MissionPlanner.MainV2 - Create SIM
+INFO MissionPlanner.Controls.HUD - OnResize start
+INFO MissionPlanner.MAVLinkInterface - Subscribed .ctor at offset 0 in file:line:column <filename unknown>:0:0 comPort_MavChanged MainV2 System.EventHandler
+INFO MissionPlanner.MainV2 - Saving config
+INFO MissionPlanner.MainV2 - Load Pluggins
+INFO MissionPlanner.Plugin.PluginLoader - Plugin path: /home/enes/.local/opt/mission-planner/app/plugins/
+INFO MissionPlanner.Plugin.PluginLoader - Plugin Load /home/enes/.local/opt/mission-planner/app/plugins/MavlinkMessagePlugin.dll
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /home/enes/.local/opt/mission-planner/app/plugins/example-watchbutton.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin Init Button change 0.1 by EOSBandi
+INFO MissionPlanner.Plugin.PluginLoader - CodeGenRoslyn: /home/enes/.local/opt/mission-planner/app/plugins/example-watchbutton.cs
+Unknown Packet 274
+INFO MissionPlanner.Plugin.PluginLoader - Plugin Init MavlinkMessagePlugin 0.1 by Michael Oborne
+INFO MissionPlanner.Plugin.PluginLoader - Plugin Load /home/enes/.local/opt/mission-planner/app/plugins/MavlinkMessagePlugin.dll time 0.014343 s
+INFO MissionPlanner.Plugin.PluginLoader - Plugin Load /home/enes/.local/opt/mission-planner/app/plugins/FaceMap.dll
+INFO MissionPlanner.Plugin.PluginLoader - Plugin Init Face Map 1.0.0.0 by Jonathan Wang
+INFO MissionPlanner.Plugin.PluginLoader - Plugin Load /home/enes/.local/opt/mission-planner/app/plugins/FaceMap.dll time 0.000365 s
+INFO MissionPlanner.Plugin.PluginLoader - Plugin Load /home/enes/.local/opt/mission-planner/app/plugins/Polly.dll
+INFO MissionPlanner.Plugin.PluginLoader - Plugin Load /home/enes/.local/opt/mission-planner/app/plugins/Polly.dll time 0.002486 s
+INFO MissionPlanner.Plugin.PluginLoader - Plugin Load /home/enes/.local/opt/mission-planner/app/plugins/Bulb.dll
+INFO MissionPlanner.Plugin.PluginLoader - Plugin Load /home/enes/.local/opt/mission-planner/app/plugins/Bulb.dll time 0.000156 s
+INFO MissionPlanner.Plugin.PluginLoader - Plugin Load /home/enes/.local/opt/mission-planner/app/plugins/opendroneid.dll
+INFO MissionPlanner.Plugin.PluginLoader - Plugin Init Open Drone ID 0.05 by Steven Borenstein, updated by BlueMark Innovations BV
+INFO MissionPlanner.Plugin.PluginLoader - Plugin Load /home/enes/.local/opt/mission-planner/app/plugins/opendroneid.dll time 0.014933 s
+INFO MissionPlanner.Plugin.PluginLoader - Plugin Load /home/enes/.local/opt/mission-planner/app/plugins/MissionPlanner.SimpleGrid.dll
+INFO MissionPlanner.Plugin.PluginLoader - Plugin Init SimpleGrid 0.1 by Michael Oborne
+INFO MissionPlanner.Plugin.PluginLoader - Plugin Load /home/enes/.local/opt/mission-planner/app/plugins/MissionPlanner.SimpleGrid.dll time 0.000321 s
+INFO MissionPlanner.Plugin.PluginLoader - Plugin Load /home/enes/.local/opt/mission-planner/app/plugins/NodaTime.Serialization.JsonNet.dll
+INFO MissionPlanner.Plugin.PluginLoader - Plugin Load /home/enes/.local/opt/mission-planner/app/plugins/NodaTime.Serialization.JsonNet.dll time 0.0057 s
+INFO MissionPlanner.Plugin.PluginLoader - Plugin Load /home/enes/.local/opt/mission-planner/app/plugins/Markdig.dll
+INFO MissionPlanner.Plugin.PluginLoader - Plugin Load /home/enes/.local/opt/mission-planner/app/plugins/Markdig.dll time 0.001429 s
+INFO MissionPlanner.Plugin.PluginLoader - Plugin Load /home/enes/.local/opt/mission-planner/app/plugins/AltitudeAngelWings.dll
+INFO MissionPlanner.Plugin.PluginLoader - Plugin Load /home/enes/.local/opt/mission-planner/app/plugins/AltitudeAngelWings.dll time 0.002681 s
+INFO MissionPlanner.Plugin.PluginLoader - Plugin Load /home/enes/.local/opt/mission-planner/app/plugins/AltitudeAngelWings.Plugin.dll
+ERROR MissionPlanner.Plugin.PluginLoader - Failed to load plugin AltitudeAngelWings.Plugin, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null
+System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.ArgumentException: A null reference or invalid value was found [GDI+ status: InvalidParameter]
+  at System.Drawing.GDIPlus.CheckStatus (System.Drawing.Status status) [0x0009b] in <728fbd68fe594062895e1f819791e76a>:0
+  at System.Drawing.Bitmap..ctor (System.Int32 width, System.Int32 height, System.Drawing.Imaging.PixelFormat format) [0x00017] in <728fbd68fe594062895e1f819791e76a>:0
+  at System.Drawing.Bitmap..ctor (System.Drawing.Image original, System.Int32 width, System.Int32 height) [0x00000] in <728fbd68fe594062895e1f819791e76a>:0
+  at System.Drawing.Bitmap..ctor (System.Drawing.Image original) [0x0000e] in <728fbd68fe594062895e1f819791e76a>:0
+  at (wrapper remoting-invoke-with-check) System.Drawing.Bitmap..ctor(System.Drawing.Image)
+  at System.Drawing.Icon.ToBitmap () [0x00021] in <728fbd68fe594062895e1f819791e76a>:0
+  at (wrapper remoting-invoke-with-check) System.Drawing.Icon.ToBitmap()
+  at AltitudeAngelWings.Plugin.AltitudeAngelPlugin.CreateSettingsMenuItem () [0x0002f] in <3c3e1a75afc547c6ba2494e65ddded3e>:0
+  at AltitudeAngelWings.Plugin.AltitudeAngelPlugin.<Init>b__9_0 () [0x00010] in <3c3e1a75afc547c6ba2494e65ddded3e>:0
+  at (wrapper managed-to-native) System.Reflection.RuntimeMethodInfo.InternalInvoke(System.Reflection.RuntimeMethodInfo,object,object[],System.Exception&)
+  at System.Reflection.RuntimeMethodInfo.Invoke (System.Object obj, System.Reflection.BindingFlags invokeAttr, System.Reflection.Binder binder, System.Object[] parameters, System.Globalization.CultureInfo culture) [0x0007c] in <12b418a7818c4ca0893feeaaf67f1e7f>:0
+   --- End of inner exception stack trace ---
+  at System.Reflection.RuntimeMethodInfo.Invoke (System.Object obj, System.Reflection.BindingFlags invokeAttr, System.Reflection.Binder binder, System.Object[] parameters, System.Globalization.CultureInfo culture) [0x0009a] in <12b418a7818c4ca0893feeaaf67f1e7f>:0
+  at System.Reflection.MethodBase.Invoke (System.Object obj, System.Object[] parameters) [0x00000] in <12b418a7818c4ca0893feeaaf67f1e7f>:0
+  at System.Delegate.DynamicInvokeImpl (System.Object[] args) [0x0010d] in <12b418a7818c4ca0893feeaaf67f1e7f>:0
+  at System.MulticastDelegate.DynamicInvokeImpl (System.Object[] args) [0x0000b] in <12b418a7818c4ca0893feeaaf67f1e7f>:0
+  at System.Delegate.DynamicInvoke (System.Object[] args) [0x00000] in <12b418a7818c4ca0893feeaaf67f1e7f>:0
+  at System.Windows.Forms.Control.Invoke (System.Delegate method, System.Object[] args) [0x00012] in <a3daa9b84fd241a497578a25f68bc3c7>:0
+  at (wrapper remoting-invoke-with-check) System.Windows.Forms.Control.Invoke(System.Delegate,object[])
+  at System.Windows.Forms.Control.Invoke (System.Delegate method) [0x00020] in <a3daa9b84fd241a497578a25f68bc3c7>:0
+  at (wrapper remoting-invoke-with-check) System.Windows.Forms.Control.Invoke(System.Delegate)
+  at AltitudeAngelWings.Plugin.AltitudeAngelPlugin.Init () [0x00011] in <3c3e1a75afc547c6ba2494e65ddded3e>:0
+  at MissionPlanner.Plugin.PluginLoader.InitPlugin (System.Reflection.Assembly asm, System.String pluginfilename) [0x00093] in <b0e70e19ad564dc7bb0b8e33a4ca21c0>:0
+INFO MissionPlanner.Plugin.PluginLoader - Plugin Load /home/enes/.local/opt/mission-planner/app/plugins/AltitudeAngelWings.Plugin.dll time 0.001793 s
+INFO MissionPlanner.Plugin.PluginLoader - Plugin Load /home/enes/.local/opt/mission-planner/app/plugins/MissionPlanner.Stats.dll
+INFO MissionPlanner.Plugin.PluginLoader - Plugin Init Stats 0.1 by Michael Oborne
+INFO MissionPlanner.Plugin.PluginLoader - Plugin Load /home/enes/.local/opt/mission-planner/app/plugins/MissionPlanner.Stats.dll time 0.004664 s
+INFO MissionPlanner.Plugin.PluginLoader - Plugin Load /home/enes/.local/opt/mission-planner/app/plugins/MissionPlanner.Gridv2.dll
+INFO MissionPlanner.Plugin.PluginLoader - Plugin Init Grid 0.1 by Michael Oborne
+INFO MissionPlanner.Plugin.PluginLoader - Plugin Load /home/enes/.local/opt/mission-planner/app/plugins/MissionPlanner.Gridv2.dll time 0.000324 s
+INFO MissionPlanner.Plugin.PluginLoader - Plugin Load /home/enes/.local/opt/mission-planner/app/plugins/TrackerHome.dll
+INFO MissionPlanner.Plugin.PluginLoader - Plugin Init GPS Tracker Home Plugin 1.0 by Will Bryan
+INFO MissionPlanner.Plugin.PluginLoader - Plugin Load /home/enes/.local/opt/mission-planner/app/plugins/TrackerHome.dll time 0.00031 s
+INFO MissionPlanner.Plugin.PluginLoader - Plugin Load /home/enes/.local/opt/mission-planner/app/plugins/TerrainMakerPlugin.dll
+INFO MissionPlanner.Plugin.PluginLoader - Plugin Init TerrainMakerPlugin 2.0 by Andras "EosBandi" Schaffer
+INFO MissionPlanner.Plugin.PluginLoader - Plugin Load /home/enes/.local/opt/mission-planner/app/plugins/TerrainMakerPlugin.dll time 0.000225 s
+INFO MissionPlanner.Plugin.PluginLoader - Plugin Load /home/enes/.local/opt/mission-planner/app/plugins/NodaTime.dll
+INFO MissionPlanner.Plugin.PluginLoader - Plugin Load /home/enes/.local/opt/mission-planner/app/plugins/NodaTime.dll time 0.001219 s
+INFO MissionPlanner.Plugin.PluginLoader - Plugin Load /home/enes/.local/opt/mission-planner/app/plugins/fixedwing-video-bridge.dll
+INFO MissionPlanner.Plugin.PluginLoader - Plugin Init AirSim Fixed-Wing Video Bridge 1.0 by AirSim fixed-wing integration
+INFO MissionPlanner.Plugin.PluginLoader - Plugin Load /home/enes/.local/opt/mission-planner/app/plugins/fixedwing-video-bridge.dll time 0.000251 s
+INFO MissionPlanner.Plugin.PluginLoader - Plugin Init Grid 1.3.9384.38250 by Michael Oborne
+ERROR MissionPlanner.Plugin.PluginLoader - System.DllNotFoundException: setupapi.dll assembly:<unknown assembly> type:<unknown type> member:(null)
+  at (wrapper managed-to-native) TrackerHomeGPS.Device.SetupDiGetClassDevs(System.Guid&,intptr,intptr,uint)
+  at TrackerHomeGPS.Device.DevicePresent (System.Guid g) [0x00017] in <61b5e1c3b6794f43be7075a5b191b88c>:0
+  at TrackerHomeGPS.GarminUSBGPS.DevicePresent () [0x00000] in <61b5e1c3b6794f43be7075a5b191b88c>:0
+  at TrackerHome.getDevice () [0x00000] in <61b5e1c3b6794f43be7075a5b191b88c>:0
+  at TrackerHome.Loaded () [0x00115] in <61b5e1c3b6794f43be7075a5b191b88c>:0
+  at MissionPlanner.Plugin.PluginLoader.PluginInit () [0x00043] in <b0e70e19ad564dc7bb0b8e33a4ca21c0>:0
+[FixedWingVideoBridge] Ubuntu HUD copy bridge ready
+INFO MissionPlanner.MainV2 - Load Pluggins... Done
+INFO MissionPlanner.MainV2 - show FlightData
+Open MissionPlanner.GCSViews.FlightData FlightData
+INFO MissionPlanner.GCSViews.FlightData - Activate Called
+INFO MissionPlanner.Controls.HUD - OnResize start
+INFO MissionPlanner.Controls.HUD - OnResize start
+INFO MissionPlanner.Controls.HUD - OnHandleCreated Start
+INFO MissionPlanner.Controls.HUD - OnLoad Start
+INFO MissionPlanner.Controls.HUD - Vendor: NVIDIA Corporation
+INFO MissionPlanner.Controls.HUD - Version: 4.6.0 NVIDIA 580.173.02
+INFO MissionPlanner.Controls.HUD - Device: NVIDIA GeForce RTX 4090/PCIe/SSE2
+INFO MissionPlanner.Controls.HUD - OnLoad Done
+INFO MissionPlanner.Controls.HUD - OnResize start
+INFO MissionPlanner.Controls.HUD - OnResize doing
+HUD resize 795 600
+HUD 1 hz drawtime 26 gl True
+INFO MissionPlanner.Controls.HUD - OnResize start
+INFO MissionPlanner.Controls.HUD - OnResize doing
+HUD resize 795 600
+INFO MissionPlanner.MainV2 - Saving config
+INFO MissionPlanner.MainV2 - show FlightData... Done
+INFO MissionPlanner.MainV2 - start http
+INFO MissionPlanner.MainV2 - start joystick
+INFO MissionPlanner.Utilities.httpserver - Listening for client
+ERROR MissionPlanner.MainV2 - Mono: closing joystick thread
+INFO MissionPlanner.MainV2 - start serialreader
+INFO MissionPlanner.MainV2 - start adsbsender
+INFO MissionPlanner.MainV2 - start plugin thread
+INFO MissionPlanner.MainV2 - start AutoConnect
+INFO MissionPlanner.Utilities.AutoConnect - {
+  "Label": "Mavlink default port",
+  "Enabled": true,
+  "Port": 14550,
+  "Protocol": "Udp",
+  "Format": "MAVLink",
+  "Direction": "Inbound",
+  "ConfigString": ""
+}
+INFO MissionPlanner.Utilities.AutoConnect - {
+  "Label": "Video udp 5600 h264",
+  "Enabled": true,
+  "Port": 5600,
+  "Protocol": "Udp",
+  "Format": "Video",
+  "Direction": "Inbound",
+  "ConfigString": "udpsrc port=5600 buffer-size=2097152 caps=\"application/x-rtp,media=(string)video,encoding-name=(string)H264,payload=(int)96,clock-rate=(int)90000\" ! rtpjitterbuffer latency=50 drop-on-latency=true ! rtph264depay ! h264parse ! openh264dec ! queue max-size-buffers=2 max-size-bytes=0 max-size-time=0 leaky=downstream ! videoconvert ! video/x-raw,format=BGRA ! appsink name=outsink sync=false drop=true max-buffers=1"
+}
+INFO MissionPlanner.MainV2 - appload time
+INFO MissionPlanner.MainV2 - ProcessCommandLine: port = UDP
+INFO MissionPlanner.MainV2 - ProcessCommandLine: baud = 14550
+ERROR MissionPlanner.Utilities.AutoConnect - System.Net.Sockets.SocketException (0x80004005): The socket is not connected
+  at System.Net.Sockets.Socket.get_RemoteEndPoint () [0x0003e] in <a85c1a570f9a4f9f9c3d2cfa5504e34f>:0
+  at MissionPlanner.Utilities.AutoConnect.clientdataMAVLink (System.IAsyncResult ar) [0x00059] in <c7cb5fd349cd49ffbca279b7c11182d1>:0
+INFO MissionPlanner.MainV2 - We are connecting to UDP 14550
+INFO MissionPlanner.MainV2 - Reset connection stats
+INFO MissionPlanner.MainV2 - Set Portname
+INFO MissionPlanner.MainV2 - Set Baudrate
+INFO MissionPlanner.MAVLinkInterface - set giveComport Base Thread current False new True
+INFO MissionPlanner.MainV2 - About to do dtr if needed
+INFO MissionPlanner.MAVLinkInterface - set giveComport Base Thread current True new False
+INFO MissionPlanner.MainV2 - creating logfile 2026-07-27 13-32-10.tlog
+INFO MissionPlanner.Controls.ProgressReporterDialogue - RunBackgroundOperation
+INFO MissionPlanner.MainV2 - Loaded 4855 airports
+Downloading[{X=59922,Y=39658}]: 0 of 1
+INFO MissionPlanner.Controls.ProgressReporterDialogue - Focus ctl
+INFO MissionPlanner.Controls.ProgressReporterDialogue - in focus invoke
+INFO MissionPlanner.Controls.ProgressReporterDialogue - DoWork
+INFO MissionPlanner.Utilities.TerrainFollow - OnPacketReceived to packets
+INFO MissionPlanner.MAVLinkInterface - Open port with UDP14550 14550
+Input Box Base Thread
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /home/enes/.local/opt/mission-planner/app/plugins/example4.cs
+INFO MissionPlanner.Plugin.PluginLoader - CodeGenRoslyn: /home/enes/.local/opt/mission-planner/app/plugins/example4.cs
+Input Box 2 Base Thread
+Input Box 3 Base Thread
+Input Box 4 Base Thread
+Input Box 5 Base Thread
+INFO MissionPlanner.Comms.UdpSerial - UDPSerial connecting to 127.0.0.1 : 49327
+INFO MissionPlanner.Comms.UdpSerial - UdpSerial DiscardInBuffer 40
+INFO MissionPlanner.MAVLinkInterface - 444 Start connect loop
+INFO MissionPlanner.MAVLinkInterface - set giveComport ProgressReporterDialogue Background thread current False new True
+bps 0 loss 0 left 40 mem 66.9404296875 mav2 False sign False mav1 0 mav2 0 signed 0
+INFO MissionPlanner.MAVLinkInterface - SubscribeToPacketType DISTANCE_SENSOR System.Func`2[MAVLink+MAVLinkMessage,System.Boolean] False 1 1
+INFO MissionPlanner.MAVLinkInterface - SubscribeToPacketType OBSTACLE_DISTANCE System.Func`2[MAVLink+MAVLinkMessage,System.Boolean] False 1 1
+INFO MissionPlanner.Utilities.Proximity - created for 1 - 1
+INFO MissionPlanner.MAVLinkInterface - Request stream EXTENDED_STATUS at 2 hz for 0:0
+INFO MissionPlanner.MAVLinkInterface - Request stream POSITION at 2 hz for 0:0
+INFO MissionPlanner.MAVLinkInterface - Request stream EXTRA1 at 4 hz for 0:0
+INFO MissionPlanner.MAVLinkInterface - Request stream EXTRA2 at 4 hz for 0:0
+INFO MissionPlanner.MAVLinkInterface - Request stream EXTRA3 at 2 hz for 0:0
+INFO MissionPlanner.MAVLinkInterface - Request stream RAW_SENSORS at 2 hz for 0:0
+INFO MissionPlanner.MAVLinkInterface - Request stream RC_CHANNELS at 2 hz for 0:0
+bps 3384 loss 0 left 0 mem 67.357421875 mav2 False sign False mav1 0 mav2 96 signed 0
+INFO MissionPlanner.MainV2 - Mav Changed 1
+INFO MissionPlanner.MAVLinkInterface - ID sys 1 comp 1 ver3 type FIXED_WING name ARDUPILOTMEGA
+INFO MissionPlanner.MAVLinkInterface - set giveComport Thread Pool Worker current True new False
+INFO MissionPlanner.MAVLinkInterface - 70 Start connect loop
+INFO MissionPlanner.MAVLinkInterface - set giveComport ProgressReporterDialogue Background thread current False new True
+INFO MissionPlanner.MAVLinkInterface - Request stream EXTENDED_STATUS at 2 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - Request stream POSITION at 2 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - Request stream EXTRA1 at 4 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - Request stream EXTRA2 at 4 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - Request stream EXTRA3 at 2 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - Request stream RAW_SENSORS at 2 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - Request stream RC_CHANNELS at 2 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd REQUEST_MESSAGE 280 0 0 0 0 0 0
+INFO MissionPlanner.MAVLinkInterface - set giveComport Base Thread current True new False
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /home/enes/.local/opt/mission-planner/app/plugins/example9-hudonoff.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin Init HUD 0.2 by Michael Oborne
+INFO MissionPlanner.Plugin.PluginLoader - CodeGenRoslyn: /home/enes/.local/opt/mission-planner/app/plugins/example9-hudonoff.cs
+INFO MissionPlanner.MAVLinkInterface - SubscribeToPacketType OPEN_DRONE_ID_ARM_STATUS System.Func`2[MAVLink+MAVLinkMessage,System.Boolean] False 1 236
+INFO MissionPlanner.MAVLinkInterface - SubscribeToPacketType OPEN_DRONE_ID_ARM_STATUS System.Func`2[MAVLink+MAVLinkMessage,System.Boolean] False 1 237
+INFO MissionPlanner.MAVLinkInterface - SubscribeToPacketType OPEN_DRONE_ID_ARM_STATUS System.Func`2[MAVLink+MAVLinkMessage,System.Boolean] False 1 238
+INFO MissionPlanner.MAVLinkInterface - SubscribeToPacketType OPEN_DRONE_ID_ARM_STATUS System.Func`2[MAVLink+MAVLinkMessage,System.Boolean] False 1 1
+bps 2396 loss 0 left 0 mem 67.5029296875 mav2 True sign False mav1 0 mav2 69 signed 0
+INFO MissionPlanner.Utilities.Airports - getAirports - regen list
+INFO MissionPlanner.Utilities.Airports - getAirports done 0.004148 sec
+bps 2355 loss 0 left 0 mem 67.5029296875 mav2 True sign False mav1 0 mav2 68 signed 0
+INFO MissionPlanner.MAVLinkInterface - ID sys 1 comp 1 ver3 type FIXED_WING name ARDUPILOTMEGA
+INFO MissionPlanner.MAVLinkInterface - set giveComport Thread Pool Worker current False new False
+INFO MissionPlanner.MAVLinkInterface - ID sys 1 comp 1 ver3 type FIXED_WING name ARDUPILOTMEGA
+INFO MissionPlanner.MAVLinkInterface - HB Selection 1-1 seen 2
+INFO MissionPlanner.MAVLinkInterface - set giveComport ProgressReporterDialogue Background thread current False new True
+INFO MissionPlanner.MAVLinkInterface - mav 1-1 seqno 2 exp 121 pkts lost 137
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /home/enes/.local/opt/mission-planner/app/plugins/example5.cs
+INFO MissionPlanner.Plugin.PluginLoader - CodeGenRoslyn: /home/enes/.local/opt/mission-planner/app/plugins/example5.cs
+bps 2329 loss 1 left 0 mem 67.5927734375 mav2 True sign False mav1 0 mav2 67 signed 0
+INFO MissionPlanner.MAVLinkInterface - ID sys 1 comp 1 ver3 type FIXED_WING name ARDUPILOTMEGA
+INFO MissionPlanner.MAVLinkInterface - set giveComport Thread Pool Worker current True new False
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd REQUEST_MESSAGE 148 0 0 0 0 0 0
+INFO MissionPlanner.MAVLinkInterface - set giveComport ProgressReporterDialogue Background thread current False new False
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd REQUEST_AUTOPILOT_CAPABILITIES 0 0 0 0 0 0 0
+INFO MissionPlanner.MAVLinkInterface - set giveComport ProgressReporterDialogue Background thread current False new False
+INFO MissionPlanner.MAVLinkInterface - SubscribeToPacketType AUTOPILOT_VERSION System.Func`2[MAVLink+MAVLinkMessage,System.Boolean] False 1 1
+MISSION_FLOAT, PARAM_FLOAT, MISSION_INT, COMMAND_INT, FTP, SET_ATTITUDE_TARGET, SET_POSITION_TARGET_GLOBAL_INT, TERRAIN, COMPASS_CALIBRATION, MAVLINK2, MISSION_FENCE, MISSION_RALLY
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd DO_SEND_BANNER 0 0 0 0 0 0 0
+INFO MissionPlanner.MAVLinkInterface - set giveComport ProgressReporterDialogue Background thread current False new False
+INFO MissionPlanner.MAVLinkInterface - set giveComport ProgressReporterDialogue Background thread current False new False
+INFO MissionPlanner.MAVLinkInterface - Done open 1 1
+INFO MissionPlanner.Controls.ProgressReporterDialogue - DoWork Done
+INFO MissionPlanner.MAVLinkInterface - 07/27/2026 13:32:16 6 ArduPlane V4.7.0 (1511f271)
+INFO MissionPlanner.MAVLinkInterface - 07/27/2026 13:32:16 6 f9ff857d650f4b1ebefb0043ae74f65c
+INFO MissionPlanner.MAVLinkInterface - getParamList 1 1
+INFO MissionPlanner.Controls.ProgressReporterDialogue - RunBackgroundOperation
+INFO MissionPlanner.Controls.ProgressReporterDialogue - Focus ctl
+INFO MissionPlanner.Controls.ProgressReporterDialogue - in focus invoke
+INFO MissionPlanner.Controls.ProgressReporterDialogue - DoWork
+INFO MissionPlanner.MAVLinkInterface - SubscribeToPacketType STATUSTEXT System.Func`2[MAVLink+MAVLinkMessage,System.Boolean] False 1 1
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd DO_SEND_BANNER 0 0 0 0 0 0 0
+INFO MissionPlanner.MAVLinkInterface - set giveComport ProgressReporterDialogue Background thread current False new False
+INFO MissionPlanner.ArduPilot.Mavlink.MAVFtp - GetFile 1-1 @PARAM/param.pck?withdefaults=1
+INFO MissionPlanner.ArduPilot.Mavlink.MAVFtp - get kCmdResetSessions
+INFO MissionPlanner.MAVLinkInterface - SubscribeToPacketType FILE_TRANSFER_PROTOCOL System.Func`2[MAVLink+MAVLinkMessage,System.Boolean] False 1 1
+INFO MissionPlanner.ArduPilot.Mavlink.MAVFtp - kCmdResetSessions
+INFO MissionPlanner.ArduPilot.RetryTimeout - Retry kCmdResetSessions 0 - 1
+INFO MissionPlanner.MAVLinkInterface - 07/27/2026 13:32:16 6 ArduPlane V4.7.0 (1511f271)
+INFO MissionPlanner.MAVLinkInterface - 07/27/2026 13:32:16 6 f9ff857d650f4b1ebefb0043ae74f65c
+INFO MissionPlanner.ArduPilot.Mavlink.MAVFtp - kRspAck kCmdResetSessions 0
+INFO MissionPlanner.ArduPilot.Mavlink.MAVFtp - get kCmdOpenFileRO @PARAM/param.pck?withdefaults=1
+INFO MissionPlanner.MAVLinkInterface - SubscribeToPacketType FILE_TRANSFER_PROTOCOL System.Func`2[MAVLink+MAVLinkMessage,System.Boolean] False 1 1
+INFO MissionPlanner.ArduPilot.RetryTimeout - Retry kCmdOpenFileRO 0 - 1
+INFO MissionPlanner.ArduPilot.Mavlink.MAVFtp - kCmdOpenFileRO @PARAM/param.pck?withdefaults=1 17256
+INFO MissionPlanner.MAVLinkInterface - 07/27/2026 13:32:16 6 ArduPlane V4.7.0 (1511f271)
+INFO MissionPlanner.MAVLinkInterface - 07/27/2026 13:32:16 6 f9ff857d650f4b1ebefb0043ae74f65c
+INFO MissionPlanner.ArduPilot.Mavlink.MAVFtp - get kCmdBurstReadFile @PARAM/param.pck?withdefaults=1 17256
+INFO MissionPlanner.MAVLinkInterface - SubscribeToPacketType FILE_TRANSFER_PROTOCOL System.Func`2[MAVLink+MAVLinkMessage,System.Boolean] False 1 1
+INFO MissionPlanner.ArduPilot.RetryTimeout - Retry kCmdBurstReadFile 0 - 1
+INFO MissionPlanner.ArduPilot.Mavlink.MAVFtp - Done 1 16244
+ERROR MissionPlanner.ArduPilot.Mavlink.MAVFtp - kCmdBurstReadFile kErrEOF
+INFO MissionPlanner.Controls.ProgressReporterDialogue - DoWork Done
+INFO MissionPlanner.ArduPilot.APFirmware - https://firmware.ardupilot.org/manifest.json.gz
+HUD 1 hz drawtime 14 gl True
+bps 21901 loss 0 left 0 mem 68.3056640625 mav2 True sign False mav1 0 mav2 196 signed 0
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /home/enes/.local/opt/mission-planner/app/plugins/example3-fencedist.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin Init FenceDist 0.10 by Michael Oborne
+INFO MissionPlanner.Plugin.PluginLoader - CodeGenRoslyn: /home/enes/.local/opt/mission-planner/app/plugins/example3-fencedist.cs
+bps 1353 loss 0 left 0 mem 71.3349609375 mav2 True sign False mav1 0 mav2 39 signed 0
+HUD 6 hz drawtime 1 gl True
+HUD 5 hz drawtime 1 gl True
+bps 2499 loss 0 left 0 mem 36.7861328125 mav2 True sign False mav1 0 mav2 71 signed 0
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd REQUEST_MESSAGE 280 0 0 0 0 0 0
+INFO MissionPlanner.MAVLinkInterface - set giveComport Thread Pool Worker current False new False
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd REQUEST_MESSAGE 259 0 0 0 0 0 0
+INFO MissionPlanner.MAVLinkInterface - set giveComport Thread Pool Worker current False new True
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd resp REQUEST_MESSAGE - ACCEPTED
+INFO MissionPlanner.MAVLinkInterface - set giveComport Thread Pool Worker current True new False
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd REQUEST_MESSAGE 269 0 0 0 0 0 0
+INFO MissionPlanner.MAVLinkInterface - set giveComport Thread Pool Worker current False new False
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /home/enes/.local/opt/mission-planner/app/plugins/example21-persistentsimple.cs
+INFO MissionPlanner.Plugin.PluginLoader - CodeGenRoslyn: /home/enes/.local/opt/mission-planner/app/plugins/example21-persistentsimple.cs
+bps 2440 loss 0 left 0 mem 39.0615234375 mav2 True sign False mav1 0 mav2 71 signed 0
+HUD 6 hz drawtime 1 gl True
+bps 2329 loss 0 left 0 mem 41.5283203125 mav2 True sign False mav1 0 mav2 67 signed 0
+HUD 7 hz drawtime 0 gl True
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /home/enes/.local/opt/mission-planner/app/plugins/example7-canrtcm.cs
+INFO MissionPlanner.Plugin.PluginLoader - Try load DroneCAN
+INFO MissionPlanner.Plugin.PluginLoader - Plugin Init CAN RTCM Extract 0.10 by Michael Oborne
+INFO MissionPlanner.Plugin.PluginLoader - CodeGenRoslyn: /home/enes/.local/opt/mission-planner/app/plugins/example7-canrtcm.cs
+HUD 5 hz drawtime 0 gl True
+bps 2329 loss 0 left 0 mem 44.384765625 mav2 True sign False mav1 0 mav2 67 signed 0
+bps 2329 loss 0 left 0 mem 46.5810546875 mav2 True sign False mav1 0 mav2 67 signed 0
+HUD 6 hz drawtime 0 gl True
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /home/enes/.local/opt/mission-planner/app/plugins/example8.cs
+INFO MissionPlanner.Plugin.PluginLoader - CodeGenRoslyn: /home/enes/.local/opt/mission-planner/app/plugins/example8.cs
+HUD 6 hz drawtime 1 gl True
+bps 2329 loss 0 left 0 mem 49.560546875 mav2 True sign False mav1 0 mav2 67 signed 0
+bps 2451 loss 0 left 0 mem 325.1552734375 mav2 True sign False mav1 0 mav2 70 signed 0
+HUD 5 hz drawtime 0 gl True
+INFO MissionPlanner.ArduPilot.APFirmware - 91541
+INFO MissionPlanner.ArduPilot.APFirmware - https://raw.githubusercontent.com/CubePilot/periph-manifest/main/manifest.json
+INFO MissionPlanner.ArduPilot.APFirmware - 91543
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /home/enes/.local/opt/mission-planner/app/plugins/example10-canlogfile.cs
+INFO MissionPlanner.Plugin.PluginLoader - Try load DroneCAN
+INFO MissionPlanner.Plugin.PluginLoader - Plugin Init CAN Log Extract 0.10 by Michael Oborne
+INFO MissionPlanner.Plugin.PluginLoader - CodeGenRoslyn: /home/enes/.local/opt/mission-planner/app/plugins/example10-canlogfile.cs
+INFO MissionPlanner.Utilities.VersionDetection - ArduPlane V4.7.0 (1511f271)
+INFO MissionPlanner.Utilities.VersionDetection - 4.7.0
+INFO MissionPlanner.Utilities.VersionDetection - ArduPlane V4.7.0 (1511f271)
+INFO MissionPlanner.Utilities.VersionDetection - 4.7.0
+INFO MissionPlanner.Utilities.Download - Get https://autotest.ardupilot.org/Parameters/versioned/Copter/stable-4.7.0/apm.pdef.xml
+INFO MissionPlanner.Utilities.Download - Get https://autotest.ardupilot.org/Parameters/versioned/Plane/stable-4.7.0/apm.pdef.xml
+INFO MissionPlanner.Utilities.Download - Get https://autotest.ardupilot.org/Parameters/versioned/Rover/stable-4.7.0/apm.pdef.xml
+INFO MissionPlanner.Utilities.Download - Get https://autotest.ardupilot.org/Parameters/versioned/Sub/stable-4.7.0/apm.pdef.xml
+INFO MissionPlanner.Utilities.Download - Get https://autotest.ardupilot.org/Parameters/versioned/Tracker/stable-4.7.0/apm.pdef.xml
+bps 2329 loss 0 left 37 mem 397.3837890625 mav2 True sign False mav1 0 mav2 67 signed 0
+HUD 7 hz drawtime 0 gl True
+INFO MissionPlanner.Utilities.Download - https://autotest.ardupilot.org/Parameters/versioned/Copter/stable-4.7.0/apm.pdef.xml NotFound
+INFO MissionPlanner.Utilities.Download - https://autotest.ardupilot.org/Parameters/versioned/Tracker/stable-4.7.0/apm.pdef.xml NotFound
+INFO MissionPlanner.Utilities.Download - https://autotest.ardupilot.org/Parameters/versioned/Plane/stable-4.7.0/apm.pdef.xml NotFound
+INFO MissionPlanner.Utilities.Download - https://autotest.ardupilot.org/Parameters/versioned/Sub/stable-4.7.0/apm.pdef.xml NotFound
+INFO MissionPlanner.Utilities.Download - https://autotest.ardupilot.org/Parameters/versioned/Rover/stable-4.7.0/apm.pdef.xml NotFound
+HUD 4 hz drawtime 0 gl True
+bps 4110 loss 0 left 0 mem 398.53515625 mav2 True sign False mav1 0 mav2 118 signed 0
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /home/enes/.local/opt/mission-planner/app/plugins/example.cs
+INFO MissionPlanner.Plugin.PluginLoader - Try load MissionPlanner.WebAPIs
+INFO MissionPlanner.Plugin.PluginLoader - CodeGenRoslyn: /home/enes/.local/opt/mission-planner/app/plugins/example.cs
+bps 3925 loss 0 left 0 mem 398.53515625 mav2 True sign False mav1 0 mav2 113 signed 0
+HUD 6 hz drawtime 0 gl True
+bps 3925 loss 0 left 0 mem 399.435546875 mav2 True sign False mav1 0 mav2 113 signed 0
+HUD 6 hz drawtime 1 gl True
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /home/enes/.local/opt/mission-planner/app/plugins/example18-externalapi.cs
+INFO MissionPlanner.Plugin.PluginLoader - Try load BouncyCastle.Cryptography
+bps 3925 loss 0 left 0 mem 137.3984375 mav2 True sign False mav1 0 mav2 113 signed 0
+HUD 5 hz drawtime 0 gl True
+CodeGenRoslyn example18-externalapi.cs: /home/enes/.local/opt/mission-planner/app/plugins/example18-externalapi.cs(313,28): error CS0433: The type 'ReadOnlySpan<T>' exists in both 'System.Memory, Version=4.0.1.2, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51' and 'mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089'
+CodeGenRoslyn example18-externalapi.cs: /home/enes/.local/opt/mission-planner/app/plugins/example18-externalapi.cs(85,42): warning CS0168: The variable 'ex' is declared but never used
+CodeGenRoslyn example18-externalapi.cs: /home/enes/.local/opt/mission-planner/app/plugins/example18-externalapi.cs(103,42): warning CS0168: The variable 'ex' is declared but never used
+INFO MissionPlanner.Plugin.PluginLoader - CodeGenRoslyn: /home/enes/.local/opt/mission-planner/app/plugins/example18-externalapi.cs
+HUD 4 hz drawtime 0 gl True
+bps 4095 loss 0 left 0 mem 141.7333984375 mav2 True sign False mav1 0 mav2 117 signed 0
+bps 3925 loss 0 left 0 mem 141.7333984375 mav2 True sign False mav1 0 mav2 113 signed 0
+HUD 7 hz drawtime 1 gl True
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /home/enes/.local/opt/mission-planner/app/plugins/example17-menuremove.cs
+INFO MissionPlanner.Plugin.PluginLoader - CodeGenRoslyn: /home/enes/.local/opt/mission-planner/app/plugins/example17-menuremove.cs
+HUD 4 hz drawtime 0 gl True
+bps 3925 loss 0 left 0 mem 142.6376953125 mav2 True sign False mav1 0 mav2 113 signed 0
+bps 3925 loss 0 left 0 mem 142.955078125 mav2 True sign False mav1 0 mav2 113 signed 0
+HUD 5 hz drawtime 1 gl True
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /home/enes/.local/opt/mission-planner/app/plugins/example13-herelink2.cs
+INFO MissionPlanner.Plugin.PluginLoader - CodeGenRoslyn: /home/enes/.local/opt/mission-planner/app/plugins/example13-herelink2.cs
+bps 3951 loss 0 left 0 mem 142.955078125 mav2 True sign False mav1 0 mav2 114 signed 0
+HUD 5 hz drawtime 0 gl True
+HUD 4 hz drawtime 0 gl True
+bps 3925 loss 0 left 0 mem 143.3134765625 mav2 True sign False mav1 0 mav2 113 signed 0
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /home/enes/.local/opt/mission-planner/app/plugins/example11-trace.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin Init tracemp 0.10 by Michael Oborne
+INFO MissionPlanner.Plugin.PluginLoader - CodeGenRoslyn: /home/enes/.local/opt/mission-planner/app/plugins/example11-trace.cs
+bps 4021 loss 0 left 0 mem 143.6513671875 mav2 True sign False mav1 0 mav2 115 signed 0
+HUD 5 hz drawtime 1 gl True
+HUD 5 hz drawtime 1 gl True
+bps 3925 loss 0 left 0 mem 143.6513671875 mav2 True sign False mav1 0 mav2 113 signed 0
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /home/enes/.local/opt/mission-planner/app/plugins/example12-forwarding.cs
+INFO MissionPlanner.Plugin.PluginLoader - CodeGenRoslyn: /home/enes/.local/opt/mission-planner/app/plugins/example12-forwarding.cs
+bps 3925 loss 0 left 0 mem 143.9384765625 mav2 True sign False mav1 0 mav2 113 signed 0
+HUD 5 hz drawtime 0 gl True
+bps 3925 loss 0 left 0 mem 143.9384765625 mav2 True sign False mav1 0 mav2 113 signed 0
+HUD 5 hz drawtime 1 gl True
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /home/enes/.local/opt/mission-planner/app/plugins/example16-donate.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin Init Donate 0.10 by Example
+INFO MissionPlanner.Plugin.PluginLoader - CodeGenRoslyn: /home/enes/.local/opt/mission-planner/app/plugins/example16-donate.cs
+HUD 4 hz drawtime 1 gl True
+bps 3925 loss 0 left 0 mem 144.2392578125 mav2 True sign False mav1 0 mav2 113 signed 0
+bps 3925 loss 0 left 0 mem 144.6015625 mav2 True sign False mav1 0 mav2 113 signed 0
+HUD 6 hz drawtime 1 gl True
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /home/enes/.local/opt/mission-planner/app/plugins/example8-modechange.cs
+INFO MissionPlanner.Plugin.PluginLoader - CodeGenRoslyn: /home/enes/.local/opt/mission-planner/app/plugins/example8-modechange.cs
+bps 4095 loss 0 left 0 mem 144.6337890625 mav2 True sign False mav1 0 mav2 117 signed 0
+HUD 6 hz drawtime 0 gl True
+HUD 4 hz drawtime 1 gl True
+bps 3962 loss 0 left 0 mem 144.99609375 mav2 True sign False mav1 0 mav2 114 signed 0
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /home/enes/.local/opt/mission-planner/app/plugins/example15-leds.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin Init LED Control 0.10 by Michael Oborne
+INFO MissionPlanner.Plugin.PluginLoader - CodeGenRoslyn: /home/enes/.local/opt/mission-planner/app/plugins/example15-leds.cs
+bps 3951 loss 0 left 0 mem 145.96484375 mav2 True sign False mav1 0 mav2 114 signed 0
+HUD 5 hz drawtime 0 gl True
+HUD 4 hz drawtime 1 gl True
+bps 3925 loss 0 left 0 mem 145.96484375 mav2 True sign False mav1 0 mav2 113 signed 0
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /home/enes/.local/opt/mission-planner/app/plugins/example23-switch.cs
+INFO MissionPlanner.Plugin.PluginLoader - Try load DeviceProgramming
+INFO MissionPlanner.Plugin.PluginLoader - Try load log4net
+CodeGenRoslyn example23-switch.cs: /home/enes/.local/opt/mission-planner/app/plugins/example23-switch.cs(280,31): error CS0121: The call is ambiguous between the following methods or properties: 'System.MemoryExtensions.AsSpan<T>(T[])' and 'System.MemoryExtensions.AsSpan<T>(T[])'
+INFO MissionPlanner.Plugin.PluginLoader - CodeGenRoslyn: /home/enes/.local/opt/mission-planner/app/plugins/example23-switch.cs
+bps 3925 loss 0 left 0 mem 154.4375 mav2 True sign False mav1 0 mav2 113 signed 0
+HUD 5 hz drawtime 0 gl True
+bps 3925 loss 0 left 0 mem 155.005859375 mav2 True sign False mav1 0 mav2 113 signed 0
+HUD 5 hz drawtime 1 gl True
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /home/enes/.local/opt/mission-planner/app/plugins/example3.cs
+INFO MissionPlanner.Plugin.PluginLoader - CodeGenRoslyn: /home/enes/.local/opt/mission-planner/app/plugins/example3.cs
+HUD 5 hz drawtime 0 gl True
+bps 4021 loss 0 left 0 mem 155.005859375 mav2 True sign False mav1 0 mav2 115 signed 0
+bps 3925 loss 0 left 0 mem 155.3291015625 mav2 True sign False mav1 0 mav2 113 signed 0
+HUD 7 hz drawtime 2 gl True
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /home/enes/.local/opt/mission-planner/app/plugins/example2-menu.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin Init Small stuff 0.10 by EOSBandi
+INFO MissionPlanner.Plugin.PluginLoader - CodeGenRoslyn: /home/enes/.local/opt/mission-planner/app/plugins/example2-menu.cs
+bps 3925 loss 0 left 0 mem 155.638671875 mav2 True sign False mav1 0 mav2 113 signed 0
+HUD 5 hz drawtime 0 gl True
+INFO MissionPlanner.MAVLinkInterface - Request stream EXTENDED_STATUS at 2 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - Request stream POSITION at 2 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - Request stream EXTRA2 at 4 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - Request stream EXTRA3 at 2 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - Request stream RAW_SENSORS at 2 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - Request stream RC_CHANNELS at 2 hz for 1:1
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd REQUEST_MESSAGE 259 0 0 0 0 0 0
+INFO MissionPlanner.MAVLinkInterface - set giveComport Thread Pool Worker current False new True
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd REQUEST_MESSAGE 280 0 0 0 0 0 0
+INFO MissionPlanner.MAVLinkInterface - set giveComport Thread Pool Worker current True new False
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd SET_MESSAGE_INTERVAL 271 500000 0 0 0 0 0
+INFO MissionPlanner.MAVLinkInterface - set giveComport Thread Pool Worker current False new False
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd resp REQUEST_MESSAGE - ACCEPTED
+INFO MissionPlanner.MAVLinkInterface - set giveComport Thread Pool Worker current False new False
+INFO MissionPlanner.MAVLinkInterface - doCommand cmd REQUEST_MESSAGE 269 0 0 0 0 0 0
+INFO MissionPlanner.MAVLinkInterface - set giveComport Thread Pool Worker current False new False
+HUD 5 hz drawtime 1 gl True
+bps 2647 loss 0 left 0 mem 155.638671875 mav2 True sign False mav1 0 mav2 77 signed 0
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /home/enes/.local/opt/mission-planner/app/plugins/example19-multiforward.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin Init Link Forward  by
+INFO MissionPlanner.Plugin.PluginLoader - CodeGenRoslyn: /home/enes/.local/opt/mission-planner/app/plugins/example19-multiforward.cs
+bps 2329 loss 0 left 0 mem 155.962890625 mav2 True sign False mav1 0 mav2 67 signed 0
+HUD 6 hz drawtime 1 gl True
+HUD 5 hz drawtime 1 gl True
+bps 2329 loss 0 left 0 mem 156.8916015625 mav2 True sign False mav1 0 mav2 67 signed 0
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /home/enes/.local/opt/mission-planner/app/plugins/example4-herelink.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin Init Camera Control 0.10 by Michael Oborne
+INFO MissionPlanner.Plugin.PluginLoader - CodeGenRoslyn: /home/enes/.local/opt/mission-planner/app/plugins/example4-herelink.cs
+bps 2525 loss 0 left 0 mem 157.03125 mav2 True sign False mav1 0 mav2 72 signed 0
+HUD 5 hz drawtime 1 gl True
+bps 2329 loss 0 left 0 mem 157.3544921875 mav2 True sign False mav1 0 mav2 67 signed 0
+HUD 6 hz drawtime 0 gl True
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /home/enes/.local/opt/mission-planner/app/plugins/example2.cs
+INFO MissionPlanner.Plugin.PluginLoader - CodeGenRoslyn: /home/enes/.local/opt/mission-planner/app/plugins/example2.cs
+HUD 4 hz drawtime 1 gl True
+bps 4110 loss 0 left 0 mem 157.984375 mav2 True sign False mav1 0 mav2 118 signed 0
+bps 3925 loss 0 left 0 mem 158.322265625 mav2 True sign False mav1 0 mav2 113 signed 0
+HUD 5 hz drawtime 1 gl True
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /home/enes/.local/opt/mission-planner/app/plugins/example5-latencytracker.cs
+INFO MissionPlanner.Plugin.PluginLoader - CodeGenRoslyn: /home/enes/.local/opt/mission-planner/app/plugins/example5-latencytracker.cs
+bps 3925 loss 0 left 0 mem 158.6748046875 mav2 True sign False mav1 0 mav2 113 signed 0
+HUD 5 hz drawtime 1 gl True
+HUD 4 hz drawtime 1 gl True
+bps 3925 loss 0 left 0 mem 158.6748046875 mav2 True sign False mav1 0 mav2 113 signed 0
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /home/enes/.local/opt/mission-planner/app/plugins/example20-multiplepositions.cs
+INFO MissionPlanner.Plugin.PluginLoader - Plugin Init multiple positions  by
+INFO MissionPlanner.Plugin.PluginLoader - CodeGenRoslyn: /home/enes/.local/opt/mission-planner/app/plugins/example20-multiplepositions.cs
+bps 4021 loss 0 left 0 mem 159.0634765625 mav2 True sign False mav1 0 mav2 115 signed 0
+HUD 5 hz drawtime 1 gl True
+HUD 5 hz drawtime 1 gl True
+bps 3925 loss 0 left 0 mem 159.384765625 mav2 True sign False mav1 0 mav2 113 signed 0
+INFO MissionPlanner.Plugin.PluginLoader - Plugin: /home/enes/.local/opt/mission-planner/app/plugins/example22-payloadconfig.cs
+INFO MissionPlanner.Plugin.PluginLoader - CodeGenRoslyn: /home/enes/.local/opt/mission-planner/app/plugins/example22-payloadconfig.cs
+bps 3925 loss 0 left 0 mem 159.498046875 mav2 True sign False mav1 0 mav2 113 signed 0
+HUD 5 hz drawtime 0 gl True
+INFO MissionPlanner.MainV2 - MainV2_FormClosing
+INFO MissionPlanner.MainV2 - GMaps write cache
+INFO MissionPlanner.MainV2 - close logs
+INFO MissionPlanner.MainV2 - close ports
+INFO MissionPlanner.MainV2 - stop adsb
+INFO MissionPlanner.Utilities.adsb - adsb stop
+INFO MissionPlanner.Utilities.adsb - adsb stopped
+INFO MissionPlanner.MainV2 - stop WarningEngine
+INFO MissionPlanner.MainV2 - stop GStreamer
+INFO MissionPlanner.MainV2 - closing vlcrender
+INFO MissionPlanner.MainV2 - closing pluginthread
+INFO MissionPlanner.MainV2 - closing serialthread
+INFO MissionPlanner.MainV2 - closing adsbthread
+INFO MissionPlanner.MainV2 - closing joystickthread
+INFO MissionPlanner.MainV2 - closing httpthread
+INFO MissionPlanner.MainV2 - sorting tlogs
+INFO MissionPlanner.MainV2 - closing MyView
+SerialReader Done
+INFO MissionPlanner.Controls.HUD - OnResize start
+INFO MissionPlanner.Controls.HUD - OnResize doing
+HUD resize 5 5
+INFO MissionPlanner.Log.LogSort - Move log /home/enes/.local/share/Mission Planner/logs/2026-07-27 13-32-10.tlog to /home/enes/.local/share/Mission Planner/logs/SITL/FIXED_WING/1/2026-07-27 13-32-10.tlog
+INFO MissionPlanner.Log.LogSort - Move log /home/enes/.local/share/Mission Planner/logs/2026-07-27 13-32-10.rlog to /home/enes/.local/share/Mission Planner/logs/SITL/FIXED_WING/1/2026-07-27 13-32-10.rlog
+MainSwitcher dispose FlightData
+FD Main loop exit
+INFO MissionPlanner.Controls.HUD - OnHandleDestroyed Start
+INFO MissionPlanner.Controls.HUD - HUD Dispose
+MainSwitcher dispose FlightPlanner
+MainSwitcher dispose HWConfig
+MainSwitcher dispose SWConfig
+MainSwitcher dispose Simulation
+MainSwitcher dispose Help
+INFO MissionPlanner.MainV2 - closing fd
+INFO MissionPlanner.MainV2 - closing fp
+INFO MissionPlanner.MainV2 - closing sim
+INFO MissionPlanner.Utilities.TerrainFollow - OnPacketReceived remove to packets
+INFO MissionPlanner.MAVLinkInterface - set giveComport Base Thread current False new False
+INFO MissionPlanner.MainV2 - Saving config
+False
+False
+INFO MissionPlanner.MainV2 - MainV2_FormClosing done
+mainv2_Dispose
+MainV2_FormClosed
+mainv2_Dispose
